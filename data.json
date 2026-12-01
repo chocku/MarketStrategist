@@ -741,7 +741,7 @@
       "name": "Agilent Technologies",
       "sector": "Health Care",
       "industry": "Life Sciences Tools & Services",
-      "marketCap": null
+      "marketCap": 51085206468
     },
     {
       "ticker": "AAPL",
@@ -769,7 +769,7 @@
       "name": "Apple Inc.",
       "sector": "Information Technology",
       "industry": "Technology Hardware, Storage & Peripherals",
-      "marketCap": null
+      "marketCap": 5144392428000
     },
     {
       "ticker": "ABBV",
@@ -797,7 +797,7 @@
       "name": "AbbVie",
       "sector": "Health Care",
       "industry": "Biotechnology",
-      "marketCap": null
+      "marketCap": 514553106676
     },
     {
       "ticker": "ABNB",
@@ -825,7 +825,7 @@
       "name": "Airbnb",
       "sector": "Consumer Discretionary",
       "industry": "Hotels, Resorts & Cruise Lines",
-      "marketCap": null
+      "marketCap": 75621919220
     },
     {
       "ticker": "ABT",
@@ -853,7 +853,7 @@
       "name": "Abbott Laboratories",
       "sector": "Health Care",
       "industry": "Health Care Equipment",
-      "marketCap": null
+      "marketCap": 183984156274
     },
     {
       "ticker": "ACGL",
@@ -881,7 +881,7 @@
       "name": "Arch Capital Group",
       "sector": "Financials",
       "industry": "Property & Casualty Insurance",
-      "marketCap": null
+      "marketCap": 35518069410
     },
     {
       "ticker": "ACN",
@@ -909,7 +909,7 @@
       "name": "Accenture",
       "sector": "Information Technology",
       "industry": "IT Consulting & Other Services",
-      "marketCap": null
+      "marketCap": 140802277166
     },
     {
       "ticker": "ADBE",
@@ -937,7 +937,7 @@
       "name": "Adobe Inc.",
       "sector": "Information Technology",
       "industry": "Application Software",
-      "marketCap": null
+      "marketCap": 88126556000
     },
     {
       "ticker": "ADI",
@@ -965,7 +965,7 @@
       "name": "Analog Devices",
       "sector": "Information Technology",
       "industry": "Semiconductors",
-      "marketCap": null
+      "marketCap": 169356673029
     },
     {
       "ticker": "ADM",
@@ -993,7 +993,7 @@
       "name": "Archer Daniels Midland",
       "sector": "Consumer Staples",
       "industry": "Agricultural Products & Services",
-      "marketCap": null
+      "marketCap": 31886585864
     },
     {
       "ticker": "ADP",
@@ -1021,7 +1021,7 @@
       "name": "Automatic Data Processing",
       "sector": "Industrials",
       "industry": "Human Resource & Employment Services",
-      "marketCap": null
+      "marketCap": 124412382589
     },
     {
       "ticker": "ADSK",
@@ -1049,7 +1049,7 @@
       "name": "Autodesk",
       "sector": "Information Technology",
       "industry": "Application Software",
-      "marketCap": null
+      "marketCap": 50244480000
     },
     {
       "ticker": "AEE",
@@ -1077,7 +1077,7 @@
       "name": "Ameren",
       "sector": "Utilities",
       "industry": "Multi-Utilities",
-      "marketCap": null
+      "marketCap": 31568104599
     },
     {
       "ticker": "AEP",
@@ -1105,7 +1105,7 @@
       "name": "American Electric Power",
       "sector": "Utilities",
       "industry": "Electric Utilities",
-      "marketCap": null
+      "marketCap": 69165734436
     },
     {
       "ticker": "AES",
@@ -1133,7 +1133,7 @@
       "name": "AES Corporation",
       "sector": "Utilities",
       "industry": "Independent Power Producers & Energy Traders",
-      "marketCap": null
+      "marketCap": 10724876809
     },
     {
       "ticker": "AFL",
@@ -1161,7 +1161,7 @@
       "name": "Aflac",
       "sector": "Financials",
       "industry": "Life & Health Insurance",
-      "marketCap": null
+      "marketCap": 62458979536
     },
     {
       "ticker": "AIG",
@@ -1189,7 +1189,7 @@
       "name": "American International Group",
       "sector": "Financials",
       "industry": "Multi-line Insurance",
-      "marketCap": null
+      "marketCap": 42480881663
     },
     {
       "ticker": "AIZ",
@@ -1217,7 +1217,7 @@
       "name": "Assurant",
       "sector": "Financials",
       "industry": "Multi-line Insurance",
-      "marketCap": null
+      "marketCap": 15899131729
     },
     {
       "ticker": "AJG",
@@ -1245,7 +1245,7 @@
       "name": "Arthur J. Gallagher & Co.",
       "sector": "Financials",
       "industry": "Insurance Brokers",
-      "marketCap": null
+      "marketCap": 74416761300
     },
     {
       "ticker": "AKAM",
@@ -1273,7 +1273,7 @@
       "name": "Akamai Technologies",
       "sector": "Information Technology",
       "industry": "Internet Services & Infrastructure",
-      "marketCap": null
+      "marketCap": 13571965367
     },
     {
       "ticker": "ALB",
@@ -1301,7 +1301,7 @@
       "name": "Albemarle Corporation",
       "sector": "Materials",
       "industry": "Specialty Chemicals",
-      "marketCap": null
+      "marketCap": 9729912050
     },
     {
       "ticker": "ALGN",
@@ -1329,7 +1329,7 @@
       "name": "Align Technology",
       "sector": "Health Care",
       "industry": "Health Care Supplies",
-      "marketCap": null
+      "marketCap": 11397756470
     },
     {
       "ticker": "ALL",
@@ -1357,7 +1357,7 @@
       "name": "Allstate",
       "sector": "Financials",
       "industry": "Property & Casualty Insurance",
-      "marketCap": null
+      "marketCap": 65809193461
     },
     {
       "ticker": "ALLE",
@@ -1385,7 +1385,7 @@
       "name": "Allegion",
       "sector": "Industrials",
       "industry": "Building Products",
-      "marketCap": null
+      "marketCap": 16116355298
     },
     {
       "ticker": "AMAT",
@@ -1413,7 +1413,7 @@
       "name": "Applied Materials",
       "sector": "Information Technology",
       "industry": "Semiconductor Materials & Equipment",
-      "marketCap": null
+      "marketCap": 263180720022
     },
     {
       "ticker": "AMCR",
@@ -1441,7 +1441,7 @@
       "name": "Amcor",
       "sector": "Materials",
       "industry": "Paper & Plastic Packaging Products & Materials",
-      "marketCap": null
+      "marketCap": 21023215808
     },
     {
       "ticker": "AMD",
@@ -1469,7 +1469,7 @@
       "name": "Advanced Micro Devices",
       "sector": "Information Technology",
       "industry": "Semiconductors",
-      "marketCap": null
+      "marketCap": 708003950817
     },
     {
       "ticker": "AME",
@@ -1497,7 +1497,7 @@
       "name": "Ametek",
       "sector": "Industrials",
       "industry": "Electrical Components & Equipment",
-      "marketCap": null
+      "marketCap": 54139686147
     },
     {
       "ticker": "AMGN",
@@ -1525,7 +1525,7 @@
       "name": "Amgen",
       "sector": "Health Care",
       "industry": "Biotechnology",
-      "marketCap": null
+      "marketCap": 252346028314
     },
     {
       "ticker": "AMP",
@@ -1553,7 +1553,7 @@
       "name": "Ameriprise Financial",
       "sector": "Financials",
       "industry": "Asset Management & Custody Banks",
-      "marketCap": null
+      "marketCap": 43786473114
     },
     {
       "ticker": "AMT",
@@ -1581,7 +1581,7 @@
       "name": "American Tower",
       "sector": "Real Estate",
       "industry": "Telecom Tower REITs",
-      "marketCap": null
+      "marketCap": 85596839346
     },
     {
       "ticker": "AMZN",
@@ -1609,7 +1609,7 @@
       "name": "Amazon",
       "sector": "Consumer Discretionary",
       "industry": "Broadline Retail",
-      "marketCap": null
+      "marketCap": 2797791405294
     },
     {
       "ticker": "ANET",
@@ -1637,7 +1637,7 @@
       "name": "Arista Networks",
       "sector": "Information Technology",
       "industry": "Communications Equipment",
-      "marketCap": null
+      "marketCap": 230103467273
     },
     {
       "ticker": "AON",
@@ -1665,7 +1665,7 @@
       "name": "Aon plc",
       "sector": "Financials",
       "industry": "Insurance Brokers",
-      "marketCap": null
+      "marketCap": 72634130775
     },
     {
       "ticker": "AOS",
@@ -1693,7 +1693,7 @@
       "name": "A. O. Smith",
       "sector": "Industrials",
       "industry": "Building Products",
-      "marketCap": null
+      "marketCap": 7133987517
     },
     {
       "ticker": "APA",
@@ -1721,7 +1721,7 @@
       "name": "APA Corporation",
       "sector": "Energy",
       "industry": "Oil & Gas Exploration & Production",
-      "marketCap": null
+      "marketCap": 15703308353
     },
     {
       "ticker": "APD",
@@ -1749,7 +1749,7 @@
       "name": "Air Products",
       "sector": "Materials",
       "industry": "Industrial Gases",
-      "marketCap": null
+      "marketCap": 70863269677
     },
     {
       "ticker": "APH",
@@ -1777,7 +1777,7 @@
       "name": "Amphenol",
       "sector": "Information Technology",
       "industry": "Electronic Components",
-      "marketCap": null
+      "marketCap": 195763026984
     },
     {
       "ticker": "APO",
@@ -1805,7 +1805,7 @@
       "name": "Apollo Global Management",
       "sector": "Financials",
       "industry": "Asset Management & Custody Banks",
-      "marketCap": null
+      "marketCap": 72965658730
     },
     {
       "ticker": "APP",
@@ -1833,7 +1833,7 @@
       "name": "AppLovin",
       "sector": "Information Technology",
       "industry": "Application Software",
-      "marketCap": null
+      "marketCap": 123184534408
     },
     {
       "ticker": "APTV",
@@ -1861,7 +1861,7 @@
       "name": "Aptiv",
       "sector": "Consumer Discretionary",
       "industry": "Automotive Parts & Equipment",
-      "marketCap": null
+      "marketCap": 7633638090
     },
     {
       "ticker": "ARE",
@@ -1889,7 +1889,7 @@
       "name": "Alexandria Real Estate Equities",
       "sector": "Real Estate",
       "industry": "Office REITs",
-      "marketCap": null
+      "marketCap": 7502840586
     },
     {
       "ticker": "ARES",
@@ -1917,7 +1917,7 @@
       "name": "Ares Management",
       "sector": "Financials",
       "industry": "Asset Management & Custody Banks",
-      "marketCap": null
+      "marketCap": 30904151576
     },
     {
       "ticker": "ATO",
@@ -1945,7 +1945,7 @@
       "name": "Atmos Energy",
       "sector": "Utilities",
       "industry": "Gas Utilities",
-      "marketCap": null
+      "marketCap": 29157089655
     },
     {
       "ticker": "AVGO",
@@ -1973,7 +1973,7 @@
       "name": "Broadcom",
       "sector": "Information Technology",
       "industry": "Semiconductors",
-      "marketCap": null
+      "marketCap": 1548088165219
     },
     {
       "ticker": "AVY",
@@ -2001,7 +2001,7 @@
       "name": "Avery Dennison",
       "sector": "Materials",
       "industry": "Paper & Plastic Packaging Products & Materials",
-      "marketCap": null
+      "marketCap": 14304131510
     },
     {
       "ticker": "AWK",
@@ -2029,7 +2029,7 @@
       "name": "American Water Works",
       "sector": "Utilities",
       "industry": "Water Utilities",
-      "marketCap": null
+      "marketCap": 30369433942
     },
     {
       "ticker": "AXON",
@@ -2057,7 +2057,7 @@
       "name": "Axon Enterprise",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "marketCap": null
+      "marketCap": 29841831639
     },
     {
       "ticker": "AXP",
@@ -2085,7 +2085,7 @@
       "name": "American Express",
       "sector": "Financials",
       "industry": "Consumer Finance",
-      "marketCap": null
+      "marketCap": 211793854885
     },
     {
       "ticker": "AZO",
@@ -2113,7 +2113,7 @@
       "name": "AutoZone",
       "sector": "Consumer Discretionary",
       "industry": "Automotive Retail",
-      "marketCap": null
+      "marketCap": 52567819404
     },
     {
       "ticker": "BA",
@@ -2141,7 +2141,7 @@
       "name": "Boeing",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "marketCap": null
+      "marketCap": 135524788738
     },
     {
       "ticker": "BAC",
@@ -2169,7 +2169,7 @@
       "name": "Bank of America",
       "sector": "Financials",
       "industry": "Diversified Banks",
-      "marketCap": null
+      "marketCap": 335626166051
     },
     {
       "ticker": "BALL",
@@ -2197,7 +2197,7 @@
       "name": "Ball Corporation",
       "sector": "Materials",
       "industry": "Metal, Glass & Plastic Containers",
-      "marketCap": null
+      "marketCap": 17202668010
     },
     {
       "ticker": "BAX",
@@ -2225,7 +2225,7 @@
       "name": "Baxter International",
       "sector": "Health Care",
       "industry": "Health Care Equipment",
-      "marketCap": null
+      "marketCap": 13787329210
     },
     {
       "ticker": "BBY",
@@ -2253,7 +2253,7 @@
       "name": "Best Buy",
       "sector": "Consumer Discretionary",
       "industry": "Computer & Electronics Retail",
-      "marketCap": null
+      "marketCap": 21549520969
     },
     {
       "ticker": "BDX",
@@ -2281,7 +2281,7 @@
       "name": "Becton Dickinson",
       "sector": "Health Care",
       "industry": "Health Care Equipment",
-      "marketCap": null
+      "marketCap": 58772385767
     },
     {
       "ticker": "BEN",
@@ -2309,7 +2309,7 @@
       "name": "Franklin Resources",
       "sector": "Financials",
       "industry": "Asset Management & Custody Banks",
-      "marketCap": null
+      "marketCap": 17778625000
     },
     {
       "ticker": "BF-B",
@@ -2337,7 +2337,7 @@
       "name": "Brown\u2013Forman",
       "sector": "Consumer Staples",
       "industry": "Distillers & Vintners",
-      "marketCap": null
+      "marketCap": 8220754506
     },
     {
       "ticker": "BG",
@@ -2365,7 +2365,7 @@
       "name": "Bunge Global",
       "sector": "Consumer Staples",
       "industry": "Agricultural Products & Services",
-      "marketCap": null
+      "marketCap": 17183289734
     },
     {
       "ticker": "BIIB",
@@ -2393,7 +2393,7 @@
       "name": "Biogen",
       "sector": "Health Care",
       "industry": "Biotechnology",
-      "marketCap": null
+      "marketCap": 38564817978
     },
     {
       "ticker": "BKNG",
@@ -2421,7 +2421,7 @@
       "name": "Booking Holdings",
       "sector": "Consumer Discretionary",
       "industry": "Hotels, Resorts & Cruise Lines",
-      "marketCap": null
+      "marketCap": 111480818424
     },
     {
       "ticker": "BKR",
@@ -2449,7 +2449,7 @@
       "name": "Baker Hughes",
       "sector": "Energy",
       "industry": "Oil & Gas Equipment & Services",
-      "marketCap": null
+      "marketCap": 47558528071
     },
     {
       "ticker": "BLDR",
@@ -2477,7 +2477,7 @@
       "name": "Builders FirstSource",
       "sector": "Industrials",
       "industry": "Building Products",
-      "marketCap": null
+      "marketCap": 6524171120
     },
     {
       "ticker": "BLK",
@@ -2505,7 +2505,7 @@
       "name": "BlackRock",
       "sector": "Financials",
       "industry": "Asset Management & Custody Banks",
-      "marketCap": null
+      "marketCap": 179717977359
     },
     {
       "ticker": "BMY",
@@ -2533,7 +2533,7 @@
       "name": "Bristol Myers Squibb",
       "sector": "Health Care",
       "industry": "Pharmaceuticals",
-      "marketCap": null
+      "marketCap": 127039934396
     },
     {
       "ticker": "BNY",
@@ -2561,7 +2561,7 @@
       "name": "BNY Mellon",
       "sector": "Financials",
       "industry": "Asset Management & Custody Banks",
-      "marketCap": null
+      "marketCap": 99777388097
     },
     {
       "ticker": "BR",
@@ -2589,7 +2589,7 @@
       "name": "Broadridge Financial Solutions",
       "sector": "Industrials",
       "industry": "Data Processing & Outsourced Services",
-      "marketCap": null
+      "marketCap": 20890721789
     },
     {
       "ticker": "BRK-B",
@@ -2617,7 +2617,7 @@
       "name": "Berkshire Hathaway",
       "sector": "Financials",
       "industry": "Multi-Sector Holdings",
-      "marketCap": null
+      "marketCap": 805952867627
     },
     {
       "ticker": "BRO",
@@ -2645,7 +2645,7 @@
       "name": "Brown & Brown",
       "sector": "Financials",
       "industry": "Insurance Brokers",
-      "marketCap": null
+      "marketCap": 25444080202
     },
     {
       "ticker": "BSX",
@@ -2673,7 +2673,7 @@
       "name": "Boston Scientific",
       "sector": "Health Care",
       "industry": "Health Care Equipment",
-      "marketCap": null
+      "marketCap": 64936400345
     },
     {
       "ticker": "BX",
@@ -2701,7 +2701,7 @@
       "name": "Blackstone Inc.",
       "sector": "Financials",
       "industry": "Asset Management & Custody Banks",
-      "marketCap": null
+      "marketCap": 91418245232
     },
     {
       "ticker": "BXP",
@@ -2729,7 +2729,7 @@
       "name": "BXP, Inc.",
       "sector": "Real Estate",
       "industry": "Office REITs",
-      "marketCap": null
+      "marketCap": 10050755703
     },
     {
       "ticker": "C",
@@ -2757,7 +2757,7 @@
       "name": "Citigroup",
       "sector": "Financials",
       "industry": "Diversified Banks",
-      "marketCap": null
+      "marketCap": 193857553265
     },
     {
       "ticker": "CAG",
@@ -2776,7 +2776,7 @@
       "vsSpx1d": -5.35,
       "vsSpx1w": -1.96,
       "vsSpx1m": 5.79,
-      "vsSpxYtd": -15.65,
+      "vsSpxYtd": -15.64,
       "vsSpx12m": -18.2,
       "high52": 19.09,
       "low52": 12.3,
@@ -2785,7 +2785,7 @@
       "name": "Conagra Brands",
       "sector": "Consumer Staples",
       "industry": "Packaged Foods & Meats",
-      "marketCap": null
+      "marketCap": 7060916336
     },
     {
       "ticker": "CAH",
@@ -2813,7 +2813,7 @@
       "name": "Cardinal Health",
       "sector": "Health Care",
       "industry": "Health Care Distributors",
-      "marketCap": null
+      "marketCap": 64905484090
     },
     {
       "ticker": "CARR",
@@ -2841,7 +2841,7 @@
       "name": "Carrier Global",
       "sector": "Industrials",
       "industry": "Building Products",
-      "marketCap": null
+      "marketCap": 44589731227
     },
     {
       "ticker": "CASY",
@@ -2869,7 +2869,7 @@
       "name": "Casey's",
       "sector": "Consumer Staples",
       "industry": "Food Retail",
-      "marketCap": null
+      "marketCap": 25394221940
     },
     {
       "ticker": "CAT",
@@ -2897,7 +2897,7 @@
       "name": "Caterpillar Inc.",
       "sector": "Industrials",
       "industry": "Construction Machinery & Heavy Transportation Equipment",
-      "marketCap": null
+      "marketCap": 261871993896
     },
     {
       "ticker": "CB",
@@ -2925,7 +2925,7 @@
       "name": "Chubb Limited",
       "sector": "Financials",
       "industry": "Property & Casualty Insurance",
-      "marketCap": null
+      "marketCap": 144135565707
     },
     {
       "ticker": "CBOE",
@@ -2953,7 +2953,7 @@
       "name": "Cboe Global Markets",
       "sector": "Financials",
       "industry": "Financial Exchanges & Data",
-      "marketCap": null
+      "marketCap": 37418038782
     },
     {
       "ticker": "CBRE",
@@ -2981,7 +2981,7 @@
       "name": "CBRE Group",
       "sector": "Real Estate",
       "industry": "Real Estate Services",
-      "marketCap": null
+      "marketCap": 39742263426
     },
     {
       "ticker": "CCI",
@@ -3009,7 +3009,7 @@
       "name": "Crown Castle",
       "sector": "Real Estate",
       "industry": "Telecom Tower REITs",
-      "marketCap": null
+      "marketCap": 36195684748
     },
     {
       "ticker": "CCL",
@@ -3037,7 +3037,7 @@
       "name": "Carnival Corporation",
       "sector": "Consumer Discretionary",
       "industry": "Hotels, Resorts & Cruise Lines",
-      "marketCap": null
+      "marketCap": 38509634094
     },
     {
       "ticker": "CDNS",
@@ -3065,7 +3065,7 @@
       "name": "Cadence Design Systems",
       "sector": "Information Technology",
       "industry": "Application Software",
-      "marketCap": null
+      "marketCap": 84212402680
     },
     {
       "ticker": "CDW",
@@ -3093,7 +3093,7 @@
       "name": "CDW Corporation",
       "sector": "Information Technology",
       "industry": "Technology Distributors",
-      "marketCap": null
+      "marketCap": 21226321562
     },
     {
       "ticker": "CEG",
@@ -3121,7 +3121,7 @@
       "name": "Constellation Energy",
       "sector": "Utilities",
       "industry": "Electric Utilities",
-      "marketCap": null
+      "marketCap": 84280558408
     },
     {
       "ticker": "CF",
@@ -3149,7 +3149,7 @@
       "name": "CF Industries",
       "sector": "Materials",
       "industry": "Fertilizers & Agricultural Chemicals",
-      "marketCap": null
+      "marketCap": 17359630388
     },
     {
       "ticker": "CFG",
@@ -3177,7 +3177,7 @@
       "name": "Citizens Financial Group",
       "sector": "Financials",
       "industry": "Regional Banks",
-      "marketCap": null
+      "marketCap": 26027819350
     },
     {
       "ticker": "CHD",
@@ -3205,7 +3205,7 @@
       "name": "Church & Dwight",
       "sector": "Consumer Staples",
       "industry": "Household Products",
-      "marketCap": null
+      "marketCap": 26298691233
     },
     {
       "ticker": "CHRW",
@@ -3233,7 +3233,7 @@
       "name": "C.H. Robinson",
       "sector": "Industrials",
       "industry": "Air Freight & Logistics",
-      "marketCap": null
+      "marketCap": 16657913546
     },
     {
       "ticker": "CHTR",
@@ -3261,7 +3261,7 @@
       "name": "Charter Communications",
       "sector": "Communication Services",
       "industry": "Cable & Satellite",
-      "marketCap": null
+      "marketCap": 17194457470
     },
     {
       "ticker": "CI",
@@ -3289,7 +3289,7 @@
       "name": "Cigna",
       "sector": "Health Care",
       "industry": "Health Care Services",
-      "marketCap": null
+      "marketCap": 71485609773
     },
     {
       "ticker": "CIEN",
@@ -3317,7 +3317,7 @@
       "name": "Ciena",
       "sector": "Information Technology",
       "industry": "Communications Equipment",
-      "marketCap": null
+      "marketCap": 39197294395
     },
     {
       "ticker": "CINF",
@@ -3345,7 +3345,7 @@
       "name": "Cincinnati Financial",
       "sector": "Financials",
       "industry": "Property & Casualty Insurance",
-      "marketCap": null
+      "marketCap": 29150075424
     },
     {
       "ticker": "CL",
@@ -3373,7 +3373,7 @@
       "name": "Colgate-Palmolive",
       "sector": "Consumer Staples",
       "industry": "Household Products",
-      "marketCap": null
+      "marketCap": 78458654633
     },
     {
       "ticker": "CLX",
@@ -3401,7 +3401,7 @@
       "name": "Clorox",
       "sector": "Consumer Staples",
       "industry": "Household Products",
-      "marketCap": null
+      "marketCap": 13526106763
     },
     {
       "ticker": "CMCSA",
@@ -3429,7 +3429,7 @@
       "name": "Comcast",
       "sector": "Communication Services",
       "industry": "Cable & Satellite",
-      "marketCap": null
+      "marketCap": 90663986176
     },
     {
       "ticker": "CME",
@@ -3457,7 +3457,7 @@
       "name": "CME Group",
       "sector": "Financials",
       "industry": "Financial Exchanges & Data",
-      "marketCap": null
+      "marketCap": 113524894708
     },
     {
       "ticker": "CMG",
@@ -3485,7 +3485,7 @@
       "name": "Chipotle Mexican Grill",
       "sector": "Consumer Discretionary",
       "industry": "Restaurants",
-      "marketCap": null
+      "marketCap": 47082369500
     },
     {
       "ticker": "CMI",
@@ -3513,7 +3513,7 @@
       "name": "Cummins",
       "sector": "Industrials",
       "industry": "Construction Machinery & Heavy Transportation Equipment",
-      "marketCap": null
+      "marketCap": 59592260000
     },
     {
       "ticker": "CMS",
@@ -3541,7 +3541,7 @@
       "name": "CMS Energy",
       "sector": "Utilities",
       "industry": "Multi-Utilities",
-      "marketCap": null
+      "marketCap": 22214102522
     },
     {
       "ticker": "CNC",
@@ -3569,7 +3569,7 @@
       "name": "Centene Corporation",
       "sector": "Health Care",
       "industry": "Managed Health Care",
-      "marketCap": null
+      "marketCap": 32946775400
     },
     {
       "ticker": "CNP",
@@ -3597,7 +3597,7 @@
       "name": "CenterPoint Energy",
       "sector": "Utilities",
       "industry": "Multi-Utilities",
-      "marketCap": null
+      "marketCap": 26694161733
     },
     {
       "ticker": "COF",
@@ -3625,7 +3625,7 @@
       "name": "Capital One",
       "sector": "Financials",
       "industry": "Consumer Finance",
-      "marketCap": null
+      "marketCap": 110603900842
     },
     {
       "ticker": "COHR",
@@ -3653,7 +3653,7 @@
       "name": "Coherent Corp.",
       "sector": "Information Technology",
       "industry": "Electronic Components",
-      "marketCap": null
+      "marketCap": 47790051446
     },
     {
       "ticker": "COIN",
@@ -3681,7 +3681,7 @@
       "name": "Coinbase",
       "sector": "Financials",
       "industry": "Financial Exchanges & Data",
-      "marketCap": null
+      "marketCap": 23247735150
     },
     {
       "ticker": "COO",
@@ -3709,7 +3709,7 @@
       "name": "Cooper Companies (The)",
       "sector": "Health Care",
       "industry": "Health Care Supplies",
-      "marketCap": null
+      "marketCap": 11565244981
     },
     {
       "ticker": "COP",
@@ -3737,7 +3737,7 @@
       "name": "ConocoPhillips",
       "sector": "Energy",
       "industry": "Oil & Gas Exploration & Production",
-      "marketCap": null
+      "marketCap": 163729758693
     },
     {
       "ticker": "COR",
@@ -3765,7 +3765,7 @@
       "name": "Cencora",
       "sector": "Health Care",
       "industry": "Health Care Distributors",
-      "marketCap": null
+      "marketCap": 66413985206
     },
     {
       "ticker": "COST",
@@ -3793,7 +3793,7 @@
       "name": "Costco",
       "sector": "Consumer Staples",
       "industry": "Consumer Staples Merchandise Retail",
-      "marketCap": null
+      "marketCap": 478460051995
     },
     {
       "ticker": "CPAY",
@@ -3821,7 +3821,7 @@
       "name": "Corpay",
       "sector": "Financials",
       "industry": "Transaction & Payment Processing Services",
-      "marketCap": null
+      "marketCap": 28985634813
     },
     {
       "ticker": "CPB",
@@ -3849,7 +3849,7 @@
       "name": "Campbell's Company (The)",
       "sector": "Consumer Staples",
       "industry": "Packaged Foods & Meats",
-      "marketCap": null
+      "marketCap": 7180934169
     },
     {
       "ticker": "CPRT",
@@ -3877,7 +3877,7 @@
       "name": "Copart",
       "sector": "Industrials",
       "industry": "Diversified Support Services",
-      "marketCap": null
+      "marketCap": 29597777611
     },
     {
       "ticker": "CPT",
@@ -3905,7 +3905,7 @@
       "name": "Camden Property Trust",
       "sector": "Real Estate",
       "industry": "Multi-Family Residential REITs",
-      "marketCap": null
+      "marketCap": 9802825950
     },
     {
       "ticker": "CRH",
@@ -3933,7 +3933,7 @@
       "name": "CRH plc",
       "sector": "Materials",
       "industry": "Construction Materials",
-      "marketCap": null
+      "marketCap": 64181462856
     },
     {
       "ticker": "CRL",
@@ -3961,7 +3961,7 @@
       "name": "Charles River Laboratories",
       "sector": "Health Care",
       "industry": "Life Sciences Tools & Services",
-      "marketCap": null
+      "marketCap": 16610110760
     },
     {
       "ticker": "CRM",
@@ -3989,7 +3989,7 @@
       "name": "Salesforce",
       "sector": "Information Technology",
       "industry": "Application Software",
-      "marketCap": null
+      "marketCap": 159299880000
     },
     {
       "ticker": "CRWD",
@@ -4017,7 +4017,7 @@
       "name": "CrowdStrike",
       "sector": "Information Technology",
       "industry": "Systems Software",
-      "marketCap": null
+      "marketCap": 242437525600
     },
     {
       "ticker": "CSCO",
@@ -4045,7 +4045,7 @@
       "name": "Cisco",
       "sector": "Information Technology",
       "industry": "Communications Equipment",
-      "marketCap": null
+      "marketCap": 386872440295
     },
     {
       "ticker": "CSGP",
@@ -4073,7 +4073,7 @@
       "name": "CoStar Group",
       "sector": "Real Estate",
       "industry": "Real Estate Services",
-      "marketCap": null
+      "marketCap": 13413926515
     },
     {
       "ticker": "CSX",
@@ -4101,7 +4101,7 @@
       "name": "CSX Corporation",
       "sector": "Industrials",
       "industry": "Rail Transportation",
-      "marketCap": null
+      "marketCap": 94492592244
     },
     {
       "ticker": "CTAS",
@@ -4129,7 +4129,7 @@
       "name": "Cintas",
       "sector": "Industrials",
       "industry": "Diversified Support Services",
-      "marketCap": null
+      "marketCap": 89659555999
     },
     {
       "ticker": "CTSH",
@@ -4157,7 +4157,7 @@
       "name": "Cognizant",
       "sector": "Information Technology",
       "industry": "IT Consulting & Other Services",
-      "marketCap": null
+      "marketCap": 28337258640
     },
     {
       "ticker": "CTVA",
@@ -4185,7 +4185,7 @@
       "name": "Corteva",
       "sector": "Materials",
       "industry": "Fertilizers & Agricultural Chemicals",
-      "marketCap": null
+      "marketCap": 5418662759
     },
     {
       "ticker": "CVNA",
@@ -4213,7 +4213,7 @@
       "name": "Carvana",
       "sector": "Consumer Discretionary",
       "industry": "Automotive Retail",
-      "marketCap": null
+      "marketCap": 51305448757
     },
     {
       "ticker": "CVS",
@@ -4241,7 +4241,7 @@
       "name": "CVS Health",
       "sector": "Health Care",
       "industry": "Health Care Services",
-      "marketCap": null
+      "marketCap": 105620594219
     },
     {
       "ticker": "CVX",
@@ -4269,7 +4269,7 @@
       "name": "Chevron Corporation",
       "sector": "Energy",
       "industry": "Integrated Oil & Gas",
-      "marketCap": null
+      "marketCap": 413646268895
     },
     {
       "ticker": "D",
@@ -4297,7 +4297,7 @@
       "name": "Dominion Energy",
       "sector": "Utilities",
       "industry": "Multi-Utilities",
-      "marketCap": null
+      "marketCap": 59933632554
     },
     {
       "ticker": "DAL",
@@ -4325,7 +4325,7 @@
       "name": "Delta Air Lines",
       "sector": "Industrials",
       "industry": "Passenger Airlines",
-      "marketCap": null
+      "marketCap": 55152794815
     },
     {
       "ticker": "DASH",
@@ -4353,7 +4353,7 @@
       "name": "DoorDash",
       "sector": "Consumer Discretionary",
       "industry": "Specialized Consumer Services",
-      "marketCap": null
+      "marketCap": 69265200597
     },
     {
       "ticker": "DD",
@@ -4381,7 +4381,7 @@
       "name": "DuPont",
       "sector": "Materials",
       "industry": "Specialty Chemicals",
-      "marketCap": null
+      "marketCap": 20486848808
     },
     {
       "ticker": "DDOG",
@@ -4409,7 +4409,7 @@
       "name": "Datadog",
       "sector": "Information Technology",
       "industry": "Application Software",
-      "marketCap": null
+      "marketCap": 57632279658
     },
     {
       "ticker": "DE",
@@ -4437,7 +4437,7 @@
       "name": "Deere & Company",
       "sector": "Industrials",
       "industry": "Agricultural & Farm Machinery",
-      "marketCap": null
+      "marketCap": 177672361491
     },
     {
       "ticker": "DECK",
@@ -4465,7 +4465,7 @@
       "name": "Deckers Brands",
       "sector": "Consumer Discretionary",
       "industry": "Footwear",
-      "marketCap": null
+      "marketCap": 11134900515
     },
     {
       "ticker": "DELL",
@@ -4493,7 +4493,7 @@
       "name": "Dell Technologies",
       "sector": "Information Technology",
       "industry": "Technology Hardware, Storage & Peripherals",
-      "marketCap": null
+      "marketCap": 103588258939
     },
     {
       "ticker": "DG",
@@ -4521,7 +4521,7 @@
       "name": "Dollar General",
       "sector": "Consumer Staples",
       "industry": "Consumer Staples Merchandise Retail",
-      "marketCap": null
+      "marketCap": 30438498516
     },
     {
       "ticker": "DGX",
@@ -4549,7 +4549,7 @@
       "name": "Quest Diagnostics",
       "sector": "Health Care",
       "industry": "Health Care Services",
-      "marketCap": null
+      "marketCap": 28933916008
     },
     {
       "ticker": "DHI",
@@ -4577,7 +4577,7 @@
       "name": "D. R. Horton",
       "sector": "Consumer Discretionary",
       "industry": "Homebuilding",
-      "marketCap": null
+      "marketCap": 40599602763
     },
     {
       "ticker": "DHR",
@@ -4605,7 +4605,7 @@
       "name": "Danaher Corporation",
       "sector": "Health Care",
       "industry": "Life Sciences Tools & Services",
-      "marketCap": null
+      "marketCap": 161094486018
     },
     {
       "ticker": "DIS",
@@ -4633,7 +4633,7 @@
       "name": "Walt Disney Company (The)",
       "sector": "Communication Services",
       "industry": "Movies & Entertainment",
-      "marketCap": null
+      "marketCap": 219635535008
     },
     {
       "ticker": "DLR",
@@ -4661,7 +4661,7 @@
       "name": "Digital Realty",
       "sector": "Real Estate",
       "industry": "Data Center REITs",
-      "marketCap": null
+      "marketCap": 62075711046
     },
     {
       "ticker": "DLTR",
@@ -4689,7 +4689,7 @@
       "name": "Dollar Tree",
       "sector": "Consumer Staples",
       "industry": "Consumer Staples Merchandise Retail",
-      "marketCap": null
+      "marketCap": 27387803901
     },
     {
       "ticker": "DOC",
@@ -4717,7 +4717,7 @@
       "name": "Healthpeak Properties",
       "sector": "Real Estate",
       "industry": "Health Care REITs",
-      "marketCap": null
+      "marketCap": 14183914978
     },
     {
       "ticker": "DOV",
@@ -4745,7 +4745,7 @@
       "name": "Dover Corporation",
       "sector": "Industrials",
       "industry": "Industrial Machinery & Supplies & Components",
-      "marketCap": null
+      "marketCap": 27278546526
     },
     {
       "ticker": "DOW",
@@ -4773,7 +4773,7 @@
       "name": "Dow Inc.",
       "sector": "Materials",
       "industry": "Commodity Chemicals",
-      "marketCap": null
+      "marketCap": 21651307838
     },
     {
       "ticker": "DPZ",
@@ -4801,7 +4801,7 @@
       "name": "Domino's",
       "sector": "Consumer Discretionary",
       "industry": "Restaurants",
-      "marketCap": null
+      "marketCap": 11510329994
     },
     {
       "ticker": "DRI",
@@ -4829,7 +4829,7 @@
       "name": "Darden Restaurants",
       "sector": "Consumer Discretionary",
       "industry": "Restaurants",
-      "marketCap": null
+      "marketCap": 27636363894
     },
     {
       "ticker": "DTE",
@@ -4857,7 +4857,7 @@
       "name": "DTE Energy",
       "sector": "Utilities",
       "industry": "Multi-Utilities",
-      "marketCap": null
+      "marketCap": 28609933852
     },
     {
       "ticker": "DUK",
@@ -4885,7 +4885,7 @@
       "name": "Duke Energy",
       "sector": "Utilities",
       "industry": "Electric Utilities",
-      "marketCap": null
+      "marketCap": 102048221911
     },
     {
       "ticker": "DVA",
@@ -4913,7 +4913,7 @@
       "name": "DaVita",
       "sector": "Health Care",
       "industry": "Health Care Services",
-      "marketCap": null
+      "marketCap": 10397999000
     },
     {
       "ticker": "DVN",
@@ -4941,7 +4941,7 @@
       "name": "Devon Energy",
       "sector": "Energy",
       "industry": "Oil & Gas Exploration & Production",
-      "marketCap": null
+      "marketCap": 50067649638
     },
     {
       "ticker": "DXCM",
@@ -4969,7 +4969,7 @@
       "name": "Dexcom",
       "sector": "Health Care",
       "industry": "Health Care Equipment",
-      "marketCap": null
+      "marketCap": 30772180574
     },
     {
       "ticker": "EBAY",
@@ -4997,7 +4997,7 @@
       "name": "eBay Inc.",
       "sector": "Consumer Discretionary",
       "industry": "Broadline Retail",
-      "marketCap": null
+      "marketCap": 48022210000
     },
     {
       "ticker": "ECL",
@@ -5025,7 +5025,7 @@
       "name": "Ecolab",
       "sector": "Materials",
       "industry": "Specialty Chemicals",
-      "marketCap": null
+      "marketCap": 86866482370
     },
     {
       "ticker": "ED",
@@ -5053,7 +5053,7 @@
       "name": "Consolidated Edison",
       "sector": "Utilities",
       "industry": "Multi-Utilities",
-      "marketCap": null
+      "marketCap": 44204304346
     },
     {
       "ticker": "EFX",
@@ -5081,7 +5081,7 @@
       "name": "Equifax",
       "sector": "Industrials",
       "industry": "Research & Consulting Services",
-      "marketCap": null
+      "marketCap": 20896926932
     },
     {
       "ticker": "EG",
@@ -5109,7 +5109,7 @@
       "name": "Everest Group",
       "sector": "Financials",
       "industry": "Reinsurance",
-      "marketCap": null
+      "marketCap": 15958122676
     },
     {
       "ticker": "EIX",
@@ -5137,7 +5137,7 @@
       "name": "Edison International",
       "sector": "Utilities",
       "industry": "Electric Utilities",
-      "marketCap": null
+      "marketCap": 24160789606
     },
     {
       "ticker": "EL",
@@ -5165,7 +5165,7 @@
       "name": "Est\u00e9e Lauder Companies (The)",
       "sector": "Consumer Staples",
       "industry": "Personal Care Products",
-      "marketCap": null
+      "marketCap": 28484788953
     },
     {
       "ticker": "ELV",
@@ -5193,7 +5193,7 @@
       "name": "Elevance Health",
       "sector": "Health Care",
       "industry": "Managed Health Care",
-      "marketCap": null
+      "marketCap": 84335256492
     },
     {
       "ticker": "EME",
@@ -5221,7 +5221,7 @@
       "name": "Emcor",
       "sector": "Industrials",
       "industry": "Construction & Engineering",
-      "marketCap": null
+      "marketCap": 28508651904
     },
     {
       "ticker": "EMR",
@@ -5249,7 +5249,7 @@
       "name": "Emerson Electric",
       "sector": "Industrials",
       "industry": "Electrical Components & Equipment",
-      "marketCap": null
+      "marketCap": 89268192000
     },
     {
       "ticker": "EOG",
@@ -5277,7 +5277,7 @@
       "name": "EOG Resources",
       "sector": "Energy",
       "industry": "Oil & Gas Exploration & Production",
-      "marketCap": null
+      "marketCap": 78560729620
     },
     {
       "ticker": "EQIX",
@@ -5305,7 +5305,7 @@
       "name": "Equinix",
       "sector": "Real Estate",
       "industry": "Data Center REITs",
-      "marketCap": null
+      "marketCap": 97335213089
     },
     {
       "ticker": "EQT",
@@ -5333,7 +5333,7 @@
       "name": "EQT Corporation",
       "sector": "Energy",
       "industry": "Oil & Gas Exploration & Production",
-      "marketCap": null
+      "marketCap": 32522314761
     },
     {
       "ticker": "ERIE",
@@ -5361,7 +5361,7 @@
       "name": "Erie Indemnity",
       "sector": "Financials",
       "industry": "Insurance Brokers",
-      "marketCap": null
+      "marketCap": 12811461791
     },
     {
       "ticker": "ES",
@@ -5389,7 +5389,7 @@
       "name": "Eversource Energy",
       "sector": "Utilities",
       "industry": "Electric Utilities",
-      "marketCap": null
+      "marketCap": 27233584714
     },
     {
       "ticker": "ESS",
@@ -5417,7 +5417,7 @@
       "name": "Essex Property Trust",
       "sector": "Real Estate",
       "industry": "Multi-Family Residential REITs",
-      "marketCap": null
+      "marketCap": 17890332517
     },
     {
       "ticker": "ETN",
@@ -5445,7 +5445,7 @@
       "name": "Eaton Corporation",
       "sector": "Industrials",
       "industry": "Electrical Components & Equipment",
-      "marketCap": null
+      "marketCap": 128383709999
     },
     {
       "ticker": "ETR",
@@ -5473,7 +5473,7 @@
       "name": "Entergy",
       "sector": "Utilities",
       "industry": "Electric Utilities",
-      "marketCap": null
+      "marketCap": 51557546355
     },
     {
       "ticker": "EVRG",
@@ -5501,7 +5501,7 @@
       "name": "Evergy",
       "sector": "Utilities",
       "industry": "Electric Utilities",
-      "marketCap": null
+      "marketCap": 20405899092
     },
     {
       "ticker": "EW",
@@ -5529,7 +5529,7 @@
       "name": "Edwards Lifesciences",
       "sector": "Health Care",
       "industry": "Health Care Equipment",
-      "marketCap": null
+      "marketCap": 60340500000
     },
     {
       "ticker": "EXC",
@@ -5557,7 +5557,7 @@
       "name": "Exelon",
       "sector": "Utilities",
       "industry": "Electric Utilities",
-      "marketCap": null
+      "marketCap": 47532804787
     },
     {
       "ticker": "EXE",
@@ -5585,7 +5585,7 @@
       "name": "Expand Energy",
       "sector": "Energy",
       "industry": "Oil & Gas Exploration & Production",
-      "marketCap": null
+      "marketCap": 20044788232
     },
     {
       "ticker": "EXPD",
@@ -5613,7 +5613,7 @@
       "name": "Expeditors International",
       "sector": "Industrials",
       "industry": "Air Freight & Logistics",
-      "marketCap": null
+      "marketCap": 25712389731
     },
     {
       "ticker": "EXPE",
@@ -5641,7 +5641,7 @@
       "name": "Expedia Group",
       "sector": "Consumer Discretionary",
       "industry": "Hotels, Resorts & Cruise Lines",
-      "marketCap": null
+      "marketCap": 28115746892
     },
     {
       "ticker": "EXR",
@@ -5669,7 +5669,7 @@
       "name": "Extra Space Storage",
       "sector": "Real Estate",
       "industry": "Self-Storage REITs",
-      "marketCap": null
+      "marketCap": 33342993002
     },
     {
       "ticker": "F",
@@ -5697,7 +5697,7 @@
       "name": "Ford Motor Company",
       "sector": "Consumer Discretionary",
       "industry": "Automobile Manufacturers",
-      "marketCap": null
+      "marketCap": 48284317950
     },
     {
       "ticker": "FANG",
@@ -5725,7 +5725,7 @@
       "name": "Diamondback Energy",
       "sector": "Energy",
       "industry": "Oil & Gas Exploration & Production",
-      "marketCap": null
+      "marketCap": 51054214762
     },
     {
       "ticker": "FAST",
@@ -5753,7 +5753,7 @@
       "name": "Fastenal",
       "sector": "Industrials",
       "industry": "Trading Companies & Distributors",
-      "marketCap": null
+      "marketCap": 60646356655
     },
     {
       "ticker": "FCX",
@@ -5781,7 +5781,7 @@
       "name": "Freeport-McMoRan",
       "sector": "Materials",
       "industry": "Copper",
-      "marketCap": null
+      "marketCap": 72765606284
     },
     {
       "ticker": "FDS",
@@ -5809,7 +5809,7 @@
       "name": "FactSet",
       "sector": "Financials",
       "industry": "Financial Exchanges & Data",
-      "marketCap": null
+      "marketCap": 11329053784
     },
     {
       "ticker": "FDX",
@@ -5837,7 +5837,7 @@
       "name": "FedEx",
       "sector": "Industrials",
       "industry": "Air Freight & Logistics",
-      "marketCap": null
+      "marketCap": 74016363522
     },
     {
       "ticker": "FE",
@@ -5865,7 +5865,7 @@
       "name": "FirstEnergy",
       "sector": "Utilities",
       "industry": "Electric Utilities",
-      "marketCap": null
+      "marketCap": 27488149249
     },
     {
       "ticker": "FFIV",
@@ -5893,7 +5893,7 @@
       "name": "F5, Inc.",
       "sector": "Information Technology",
       "industry": "Communications Equipment",
-      "marketCap": null
+      "marketCap": 18711476617
     },
     {
       "ticker": "FICO",
@@ -5921,7 +5921,7 @@
       "name": "Fair Isaac",
       "sector": "Information Technology",
       "industry": "Application Software",
-      "marketCap": null
+      "marketCap": 15120379179
     },
     {
       "ticker": "FIS",
@@ -5949,7 +5949,7 @@
       "name": "Fidelity National Information Services",
       "sector": "Financials",
       "industry": "Transaction & Payment Processing Services",
-      "marketCap": null
+      "marketCap": 14226978734
     },
     {
       "ticker": "FISV",
@@ -5977,7 +5977,7 @@
       "name": "Fiserv",
       "sector": "Financials",
       "industry": "Transaction & Payment Processing Services",
-      "marketCap": null
+      "marketCap": 31172675914
     },
     {
       "ticker": "FITB",
@@ -6005,7 +6005,7 @@
       "name": "Fifth Third Bancorp",
       "sector": "Financials",
       "industry": "Regional Banks",
-      "marketCap": null
+      "marketCap": 46411246490
     },
     {
       "ticker": "FIX",
@@ -6033,7 +6033,7 @@
       "name": "Comfort Systems USA",
       "sector": "Industrials",
       "industry": "Construction & Engineering",
-      "marketCap": null
+      "marketCap": 40339447030
     },
     {
       "ticker": "FOX",
@@ -6061,7 +6061,7 @@
       "name": "Fox Corporation (Class B)",
       "sector": "Communication Services",
       "industry": "Broadcasting",
-      "marketCap": null
+      "marketCap": 13122421359
     },
     {
       "ticker": "FOXA",
@@ -6089,7 +6089,7 @@
       "name": "Fox Corporation (Class A)",
       "sector": "Communication Services",
       "industry": "Broadcasting",
-      "marketCap": null
+      "marketCap": 23233919649
     },
     {
       "ticker": "FRT",
@@ -6117,7 +6117,7 @@
       "name": "Federal Realty Investment Trust",
       "sector": "Real Estate",
       "industry": "Retail REITs",
-      "marketCap": null
+      "marketCap": 9696350130
     },
     {
       "ticker": "FSLR",
@@ -6145,7 +6145,7 @@
       "name": "First Solar",
       "sector": "Information Technology",
       "industry": "Semiconductors",
-      "marketCap": null
+      "marketCap": 15903985913
     },
     {
       "ticker": "FTNT",
@@ -6173,7 +6173,7 @@
       "name": "Fortinet",
       "sector": "Information Technology",
       "industry": "Systems Software",
-      "marketCap": null
+      "marketCap": 106106780795
     },
     {
       "ticker": "FTV",
@@ -6201,7 +6201,7 @@
       "name": "Fortive",
       "sector": "Industrials",
       "industry": "Industrial Machinery & Supplies & Components",
-      "marketCap": null
+      "marketCap": 19835026547
     },
     {
       "ticker": "GD",
@@ -6229,7 +6229,7 @@
       "name": "General Dynamics",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "marketCap": null
+      "marketCap": 98112824263
     },
     {
       "ticker": "GDDY",
@@ -6257,7 +6257,7 @@
       "name": "GoDaddy",
       "sector": "Information Technology",
       "industry": "Internet Services & Infrastructure",
-      "marketCap": null
+      "marketCap": 12526463866
     },
     {
       "ticker": "GE",
@@ -6285,7 +6285,7 @@
       "name": "GE Aerospace",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "marketCap": null
+      "marketCap": 342762832195
     },
     {
       "ticker": "GEHC",
@@ -6313,7 +6313,7 @@
       "name": "GE HealthCare",
       "sector": "Health Care",
       "industry": "Health Care Equipment",
-      "marketCap": null
+      "marketCap": 37617867539
     },
     {
       "ticker": "GEN",
@@ -6341,7 +6341,7 @@
       "name": "Gen Digital",
       "sector": "Information Technology",
       "industry": "Systems Software",
-      "marketCap": null
+      "marketCap": 17798282400
     },
     {
       "ticker": "GEV",
@@ -6369,7 +6369,7 @@
       "name": "GE Vernova",
       "sector": "Industrials",
       "industry": "Heavy Electrical Equipment",
-      "marketCap": null
+      "marketCap": 205458219253
     },
     {
       "ticker": "GILD",
@@ -6397,7 +6397,7 @@
       "name": "Gilead Sciences",
       "sector": "Health Care",
       "industry": "Biotechnology",
-      "marketCap": null
+      "marketCap": 217133677766
     },
     {
       "ticker": "GIS",
@@ -6425,7 +6425,7 @@
       "name": "General Mills",
       "sector": "Consumer Staples",
       "industry": "Packaged Foods & Meats",
-      "marketCap": null
+      "marketCap": 18387890882
     },
     {
       "ticker": "GL",
@@ -6453,7 +6453,7 @@
       "name": "Globe Life",
       "sector": "Financials",
       "industry": "Life & Health Insurance",
-      "marketCap": null
+      "marketCap": 11668263967
     },
     {
       "ticker": "GLW",
@@ -6481,7 +6481,7 @@
       "name": "Corning Inc.",
       "sector": "Information Technology",
       "industry": "Electronic Components",
-      "marketCap": null
+      "marketCap": 93548160111
     },
     {
       "ticker": "GM",
@@ -6509,7 +6509,7 @@
       "name": "General Motors",
       "sector": "Consumer Discretionary",
       "industry": "Automobile Manufacturers",
-      "marketCap": null
+      "marketCap": 71220877783
     },
     {
       "ticker": "GNRC",
@@ -6537,7 +6537,7 @@
       "name": "Generac",
       "sector": "Industrials",
       "industry": "Electrical Components & Equipment",
-      "marketCap": null
+      "marketCap": 12946901769
     },
     {
       "ticker": "GOOG",
@@ -6565,7 +6565,7 @@
       "name": "Alphabet Inc. (Class C)",
       "sector": "Communication Services",
       "industry": "Interactive Media & Services",
-      "marketCap": null
+      "marketCap": 1627840619999
     },
     {
       "ticker": "GOOGL",
@@ -6593,7 +6593,7 @@
       "name": "Alphabet Inc. (Class A)",
       "sector": "Communication Services",
       "industry": "Interactive Media & Services",
-      "marketCap": null
+      "marketCap": 1737902080000
     },
     {
       "ticker": "GPC",
@@ -6621,7 +6621,7 @@
       "name": "Genuine Parts Company",
       "sector": "Consumer Discretionary",
       "industry": "Distributors",
-      "marketCap": null
+      "marketCap": 16928404302
     },
     {
       "ticker": "GPN",
@@ -6649,7 +6649,7 @@
       "name": "Global Payments",
       "sector": "Financials",
       "industry": "Transaction & Payment Processing Services",
-      "marketCap": null
+      "marketCap": 25108645652
     },
     {
       "ticker": "GRMN",
@@ -6677,7 +6677,7 @@
       "name": "Garmin",
       "sector": "Consumer Discretionary",
       "industry": "Consumer Electronics",
-      "marketCap": null
+      "marketCap": 55307404431
     },
     {
       "ticker": "GS",
@@ -6705,7 +6705,7 @@
       "name": "Goldman Sachs",
       "sector": "Financials",
       "industry": "Investment Banking & Brokerage",
-      "marketCap": null
+      "marketCap": 239553574218
     },
     {
       "ticker": "GWW",
@@ -6733,7 +6733,7 @@
       "name": "W. W. Grainger",
       "sector": "Industrials",
       "industry": "Industrial Machinery & Supplies & Components",
-      "marketCap": null
+      "marketCap": 67057990019
     },
     {
       "ticker": "HAL",
@@ -6761,7 +6761,7 @@
       "name": "Halliburton",
       "sector": "Energy",
       "industry": "Oil & Gas Equipment & Services",
-      "marketCap": null
+      "marketCap": 26831978534
     },
     {
       "ticker": "HAS",
@@ -6789,7 +6789,7 @@
       "name": "Hasbro",
       "sector": "Consumer Discretionary",
       "industry": "Leisure Products",
-      "marketCap": null
+      "marketCap": 15673001723
     },
     {
       "ticker": "HBAN",
@@ -6817,7 +6817,7 @@
       "name": "Huntington Bancshares",
       "sector": "Financials",
       "industry": "Regional Banks",
-      "marketCap": null
+      "marketCap": 30029270039
     },
     {
       "ticker": "HCA",
@@ -6845,7 +6845,7 @@
       "name": "HCA Healthcare",
       "sector": "Health Care",
       "industry": "Health Care Facilities",
-      "marketCap": null
+      "marketCap": 102495194050
     },
     {
       "ticker": "HD",
@@ -6873,7 +6873,7 @@
       "name": "Home Depot (The)",
       "sector": "Consumer Discretionary",
       "industry": "Home Improvement Retail",
-      "marketCap": null
+      "marketCap": 354526924836
     },
     {
       "ticker": "HIG",
@@ -6901,7 +6901,7 @@
       "name": "Hartford (The)",
       "sector": "Financials",
       "industry": "Property & Casualty Insurance",
-      "marketCap": null
+      "marketCap": 36681095666
     },
     {
       "ticker": "HII",
@@ -6929,7 +6929,7 @@
       "name": "Huntington Ingalls Industries",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "marketCap": null
+      "marketCap": 11994810603
     },
     {
       "ticker": "HLT",
@@ -6957,7 +6957,7 @@
       "name": "Hilton Worldwide",
       "sector": "Consumer Discretionary",
       "industry": "Hotels, Resorts & Cruise Lines",
-      "marketCap": null
+      "marketCap": 82070731341
     },
     {
       "ticker": "HON",
@@ -6985,7 +6985,7 @@
       "name": "Honeywell",
       "sector": "Industrials",
       "industry": "Industrial Conglomerates",
-      "marketCap": null
+      "marketCap": 72414866637
     },
     {
       "ticker": "HOOD",
@@ -7013,7 +7013,7 @@
       "name": "Robinhood Markets",
       "sector": "Financials",
       "industry": "Investment Banking & Brokerage",
-      "marketCap": null
+      "marketCap": 54992297215
     },
     {
       "ticker": "HPE",
@@ -7041,7 +7041,7 @@
       "name": "Hewlett Packard Enterprise",
       "sector": "Information Technology",
       "industry": "Technology Hardware, Storage & Peripherals",
-      "marketCap": null
+      "marketCap": 58759400000
     },
     {
       "ticker": "HPQ",
@@ -7069,7 +7069,7 @@
       "name": "HP Inc.",
       "sector": "Information Technology",
       "industry": "Technology Hardware, Storage & Peripherals",
-      "marketCap": null
+      "marketCap": 27648911109
     },
     {
       "ticker": "HRL",
@@ -7097,7 +7097,7 @@
       "name": "Hormel Foods",
       "sector": "Consumer Staples",
       "industry": "Packaged Foods & Meats",
-      "marketCap": null
+      "marketCap": 12256312316
     },
     {
       "ticker": "HSIC",
@@ -7125,7 +7125,7 @@
       "name": "Henry Schein",
       "sector": "Health Care",
       "industry": "Health Care Distributors",
-      "marketCap": null
+      "marketCap": 9493049986
     },
     {
       "ticker": "HST",
@@ -7153,7 +7153,7 @@
       "name": "Host Hotels & Resorts",
       "sector": "Real Estate",
       "industry": "Hotel & Resort REITs",
-      "marketCap": null
+      "marketCap": 17080940650
     },
     {
       "ticker": "HSY",
@@ -7181,7 +7181,7 @@
       "name": "Hershey Company (The)",
       "sector": "Consumer Staples",
       "industry": "Packaged Foods & Meats",
-      "marketCap": null
+      "marketCap": 26062085762
     },
     {
       "ticker": "HUBB",
@@ -7209,7 +7209,7 @@
       "name": "Hubbell Incorporated",
       "sector": "Industrials",
       "industry": "Industrial Machinery & Supplies & Components",
-      "marketCap": null
+      "marketCap": 23152840687
     },
     {
       "ticker": "HUM",
@@ -7237,7 +7237,7 @@
       "name": "Humana",
       "sector": "Health Care",
       "industry": "Managed Health Care",
-      "marketCap": null
+      "marketCap": 49612250510
     },
     {
       "ticker": "HWM",
@@ -7265,7 +7265,7 @@
       "name": "Howmet Aerospace",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "marketCap": null
+      "marketCap": 87998289832
     },
     {
       "ticker": "IBKR",
@@ -7293,7 +7293,7 @@
       "name": "Interactive Brokers",
       "sector": "Financials",
       "industry": "Investment Banking & Brokerage",
-      "marketCap": null
+      "marketCap": 35817823690
     },
     {
       "ticker": "IBM",
@@ -7321,7 +7321,7 @@
       "name": "IBM",
       "sector": "Information Technology",
       "industry": "IT Consulting & Other Services",
-      "marketCap": null
+      "marketCap": 231781426218
     },
     {
       "ticker": "ICE",
@@ -7349,7 +7349,7 @@
       "name": "Intercontinental Exchange",
       "sector": "Financials",
       "industry": "Financial Exchanges & Data",
-      "marketCap": null
+      "marketCap": 99566214681
     },
     {
       "ticker": "IDXX",
@@ -7377,7 +7377,7 @@
       "name": "Idexx Laboratories",
       "sector": "Health Care",
       "industry": "Health Care Equipment",
-      "marketCap": null
+      "marketCap": 55877976657
     },
     {
       "ticker": "IEX",
@@ -7405,7 +7405,7 @@
       "name": "IDEX Corporation",
       "sector": "Industrials",
       "industry": "Industrial Machinery & Supplies & Components",
-      "marketCap": null
+      "marketCap": 17016075879
     },
     {
       "ticker": "IFF",
@@ -7433,7 +7433,7 @@
       "name": "International Flavors & Fragrances",
       "sector": "Materials",
       "industry": "Specialty Chemicals",
-      "marketCap": null
+      "marketCap": 21198126865
     },
     {
       "ticker": "INCY",
@@ -7461,7 +7461,7 @@
       "name": "Incyte",
       "sector": "Health Care",
       "industry": "Biotechnology",
-      "marketCap": null
+      "marketCap": 24596466809
     },
     {
       "ticker": "INTC",
@@ -7489,7 +7489,7 @@
       "name": "Intel",
       "sector": "Information Technology",
       "industry": "Semiconductors",
-      "marketCap": null
+      "marketCap": 314648000000
     },
     {
       "ticker": "INTU",
@@ -7517,7 +7517,7 @@
       "name": "Intuit",
       "sector": "Information Technology",
       "industry": "Application Software",
-      "marketCap": null
+      "marketCap": 71279000113
     },
     {
       "ticker": "INVH",
@@ -7545,7 +7545,7 @@
       "name": "Invitation Homes",
       "sector": "Real Estate",
       "industry": "Single-Family Residential REITs",
-      "marketCap": null
+      "marketCap": 15901865745
     },
     {
       "ticker": "IP",
@@ -7573,7 +7573,7 @@
       "name": "International Paper",
       "sector": "Materials",
       "industry": "Paper & Plastic Packaging Products & Materials",
-      "marketCap": null
+      "marketCap": 17688724836
     },
     {
       "ticker": "IQV",
@@ -7601,7 +7601,7 @@
       "name": "IQVIA",
       "sector": "Health Care",
       "industry": "Life Sciences Tools & Services",
-      "marketCap": null
+      "marketCap": 41972912000
     },
     {
       "ticker": "IR",
@@ -7629,7 +7629,7 @@
       "name": "Ingersoll Rand",
       "sector": "Industrials",
       "industry": "Industrial Machinery & Supplies & Components",
-      "marketCap": null
+      "marketCap": 32895134183
     },
     {
       "ticker": "IRM",
@@ -7657,7 +7657,7 @@
       "name": "Iron Mountain",
       "sector": "Real Estate",
       "industry": "Other Specialized REITs",
-      "marketCap": null
+      "marketCap": 31311265922
     },
     {
       "ticker": "ISRG",
@@ -7685,7 +7685,7 @@
       "name": "Intuitive Surgical",
       "sector": "Health Care",
       "industry": "Health Care Equipment",
-      "marketCap": null
+      "marketCap": 148651225589
     },
     {
       "ticker": "IT",
@@ -7713,7 +7713,7 @@
       "name": "Gartner",
       "sector": "Information Technology",
       "industry": "IT Consulting & Other Services",
-      "marketCap": null
+      "marketCap": 11604445329
     },
     {
       "ticker": "ITW",
@@ -7741,7 +7741,7 @@
       "name": "Illinois Tool Works",
       "sector": "Industrials",
       "industry": "Industrial Machinery & Supplies & Components",
-      "marketCap": null
+      "marketCap": 80982790000
     },
     {
       "ticker": "IVZ",
@@ -7769,7 +7769,7 @@
       "name": "Invesco",
       "sector": "Financials",
       "industry": "Asset Management & Custody Banks",
-      "marketCap": null
+      "marketCap": 12865012015
     },
     {
       "ticker": "J",
@@ -7797,7 +7797,7 @@
       "name": "Jacobs Solutions",
       "sector": "Industrials",
       "industry": "Construction & Engineering",
-      "marketCap": null
+      "marketCap": 16802510853
     },
     {
       "ticker": "JBHT",
@@ -7825,7 +7825,7 @@
       "name": "J.B. Hunt",
       "sector": "Industrials",
       "industry": "Cargo Ground Transportation",
-      "marketCap": null
+      "marketCap": 21659370056
     },
     {
       "ticker": "JBL",
@@ -7853,7 +7853,7 @@
       "name": "Jabil",
       "sector": "Information Technology",
       "industry": "Electronic Manufacturing Services",
-      "marketCap": null
+      "marketCap": 25325541151
     },
     {
       "ticker": "JCI",
@@ -7881,7 +7881,7 @@
       "name": "Johnson Controls",
       "sector": "Industrials",
       "industry": "Building Products",
-      "marketCap": null
+      "marketCap": 83889917100
     },
     {
       "ticker": "JKHY",
@@ -7909,7 +7909,7 @@
       "name": "Jack Henry & Associates",
       "sector": "Financials",
       "industry": "Transaction & Payment Processing Services",
-      "marketCap": null
+      "marketCap": 12380295732
     },
     {
       "ticker": "JNJ",
@@ -7937,7 +7937,7 @@
       "name": "Johnson & Johnson",
       "sector": "Health Care",
       "industry": "Pharmaceuticals",
-      "marketCap": null
+      "marketCap": 652284789675
     },
     {
       "ticker": "JPM",
@@ -7965,7 +7965,7 @@
       "name": "JPMorgan Chase",
       "sector": "Financials",
       "industry": "Diversified Banks",
-      "marketCap": null
+      "marketCap": 855929500845
     },
     {
       "ticker": "KDP",
@@ -7993,7 +7993,7 @@
       "name": "Keurig Dr Pepper",
       "sector": "Consumer Staples",
       "industry": "Soft Drinks & Non-alcoholic Beverages",
-      "marketCap": null
+      "marketCap": 48695948229
     },
     {
       "ticker": "KEY",
@@ -8021,7 +8021,7 @@
       "name": "KeyCorp",
       "sector": "Financials",
       "industry": "Regional Banks",
-      "marketCap": null
+      "marketCap": 21478628501
     },
     {
       "ticker": "KEYS",
@@ -8049,7 +8049,7 @@
       "name": "Keysight Technologies",
       "sector": "Information Technology",
       "industry": "Electronic Equipment & Instruments",
-      "marketCap": null
+      "marketCap": 48812270000
     },
     {
       "ticker": "KHC",
@@ -8077,7 +8077,7 @@
       "name": "Kraft Heinz",
       "sector": "Consumer Staples",
       "industry": "Packaged Foods & Meats",
-      "marketCap": null
+      "marketCap": 30010063781
     },
     {
       "ticker": "KIM",
@@ -8105,7 +8105,7 @@
       "name": "Kimco Realty",
       "sector": "Real Estate",
       "industry": "Retail REITs",
-      "marketCap": null
+      "marketCap": 16984329255
     },
     {
       "ticker": "KKR",
@@ -8133,7 +8133,7 @@
       "name": "KKR & Co.",
       "sector": "Financials",
       "industry": "Asset Management & Custody Banks",
-      "marketCap": null
+      "marketCap": 86029015263
     },
     {
       "ticker": "KLAC",
@@ -8161,7 +8161,7 @@
       "name": "KLA Corporation",
       "sector": "Information Technology",
       "industry": "Semiconductor Materials & Equipment",
-      "marketCap": null
+      "marketCap": 190193426636
     },
     {
       "ticker": "KMB",
@@ -8189,7 +8189,7 @@
       "name": "Kimberly-Clark",
       "sector": "Consumer Staples",
       "industry": "Household Products",
-      "marketCap": null
+      "marketCap": 66154198849
     },
     {
       "ticker": "KMI",
@@ -8217,7 +8217,7 @@
       "name": "Kinder Morgan",
       "sector": "Energy",
       "industry": "Oil & Gas Storage & Transportation",
-      "marketCap": null
+      "marketCap": 71242333023
     },
     {
       "ticker": "KO",
@@ -8245,7 +8245,7 @@
       "name": "Coca-Cola Company (The)",
       "sector": "Consumer Staples",
       "industry": "Soft Drinks & Non-alcoholic Beverages",
-      "marketCap": null
+      "marketCap": 412724510019
     },
     {
       "ticker": "KR",
@@ -8273,7 +8273,7 @@
       "name": "Kroger",
       "sector": "Consumer Staples",
       "industry": "Food Retail",
-      "marketCap": null
+      "marketCap": 39604878222
     },
     {
       "ticker": "L",
@@ -8301,7 +8301,7 @@
       "name": "Loews Corporation",
       "sector": "Financials",
       "industry": "Multi-line Insurance",
-      "marketCap": null
+      "marketCap": 22289264850
     },
     {
       "ticker": "LDOS",
@@ -8329,7 +8329,7 @@
       "name": "Leidos",
       "sector": "Industrials",
       "industry": "Diversified Support Services",
-      "marketCap": null
+      "marketCap": 15952026579
     },
     {
       "ticker": "LEN",
@@ -8357,7 +8357,7 @@
       "name": "Lennar",
       "sector": "Consumer Discretionary",
       "industry": "Homebuilding",
-      "marketCap": null
+      "marketCap": 17104055546
     },
     {
       "ticker": "LH",
@@ -8385,7 +8385,7 @@
       "name": "Labcorp",
       "sector": "Health Care",
       "industry": "Health Care Services",
-      "marketCap": null
+      "marketCap": 30079728000
     },
     {
       "ticker": "LHX",
@@ -8413,7 +8413,7 @@
       "name": "L3Harris",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "marketCap": null
+      "marketCap": 49791938011
     },
     {
       "ticker": "LII",
@@ -8441,7 +8441,7 @@
       "name": "Lennox International",
       "sector": "Industrials",
       "industry": "Building Products",
-      "marketCap": null
+      "marketCap": 11942163262
     },
     {
       "ticker": "LIN",
@@ -8469,7 +8469,7 @@
       "name": "Linde plc",
       "sector": "Materials",
       "industry": "Industrial Gases",
-      "marketCap": null
+      "marketCap": 243470491354
     },
     {
       "ticker": "LITE",
@@ -8497,7 +8497,7 @@
       "name": "Lumentum",
       "sector": "Information Technology",
       "industry": "Communications Equipment",
-      "marketCap": null
+      "marketCap": 49943809536
     },
     {
       "ticker": "LLY",
@@ -8525,7 +8525,7 @@
       "name": "Lilly (Eli)",
       "sector": "Health Care",
       "industry": "Pharmaceuticals",
-      "marketCap": null
+      "marketCap": 1241983611623
     },
     {
       "ticker": "LMT",
@@ -8553,7 +8553,7 @@
       "name": "Lockheed Martin",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "marketCap": null
+      "marketCap": 141062983416
     },
     {
       "ticker": "LNT",
@@ -8581,7 +8581,7 @@
       "name": "Alliant Energy",
       "sector": "Utilities",
       "industry": "Electric Utilities",
-      "marketCap": null
+      "marketCap": 18824468702
     },
     {
       "ticker": "LOW",
@@ -8609,7 +8609,7 @@
       "name": "Lowe's",
       "sector": "Consumer Discretionary",
       "industry": "Home Improvement Retail",
-      "marketCap": null
+      "marketCap": 132783210279
     },
     {
       "ticker": "LRCX",
@@ -8637,7 +8637,7 @@
       "name": "Lam Research",
       "sector": "Information Technology",
       "industry": "Semiconductor Materials & Equipment",
-      "marketCap": null
+      "marketCap": 247435791680
     },
     {
       "ticker": "LULU",
@@ -8665,7 +8665,7 @@
       "name": "Lululemon Athletica",
       "sector": "Consumer Discretionary",
       "industry": "Apparel, Accessories & Luxury Goods",
-      "marketCap": null
+      "marketCap": 10671336107
     },
     {
       "ticker": "LUV",
@@ -8693,7 +8693,35 @@
       "name": "Southwest Airlines",
       "sector": "Industrials",
       "industry": "Passenger Airlines",
-      "marketCap": null
+      "marketCap": 22771406693
+    },
+    {
+      "ticker": "LVS",
+      "price": 38.77,
+      "ma50": 38.13,
+      "ma200": 46.53,
+      "above50": true,
+      "above200": false,
+      "return1d": -5.78,
+      "return1w": -0.95,
+      "return1m": 5.73,
+      "return3m": -10.84,
+      "returnYtd": -39.01,
+      "return12m": -41.65,
+      "returnFromLow": -0.21,
+      "vsSpx1d": -6.43,
+      "vsSpx1w": -2.43,
+      "vsSpx1m": 8.83,
+      "vsSpxYtd": -46.1,
+      "vsSpx12m": -48.48,
+      "high52": 67.74,
+      "low52": 35.39,
+      "newHigh": false,
+      "newLow": false,
+      "name": "Las Vegas Sands",
+      "sector": "Consumer Discretionary",
+      "industry": "Casinos & Gaming",
+      "marketCap": 24308407456
     },
     {
       "ticker": "LYB",
@@ -8721,7 +8749,7 @@
       "name": "LyondellBasell",
       "sector": "Materials",
       "industry": "Specialty Chemicals",
-      "marketCap": null
+      "marketCap": 18547654420
     },
     {
       "ticker": "LYV",
@@ -8749,7 +8777,7 @@
       "name": "Live Nation Entertainment",
       "sector": "Communication Services",
       "industry": "Movies & Entertainment",
-      "marketCap": null
+      "marketCap": 43318667637
     },
     {
       "ticker": "MA",
@@ -8777,7 +8805,7 @@
       "name": "Mastercard",
       "sector": "Financials",
       "industry": "Transaction & Payment Processing Services",
-      "marketCap": null
+      "marketCap": 573933449240
     },
     {
       "ticker": "MAA",
@@ -8805,7 +8833,7 @@
       "name": "Mid-America Apartment Communities",
       "sector": "Real Estate",
       "industry": "Multi-Family Residential REITs",
-      "marketCap": null
+      "marketCap": 13455212476
     },
     {
       "ticker": "MAR",
@@ -8833,7 +8861,7 @@
       "name": "Marriott International",
       "sector": "Consumer Discretionary",
       "industry": "Hotels, Resorts & Cruise Lines",
-      "marketCap": null
+      "marketCap": 108396475917
     },
     {
       "ticker": "MAS",
@@ -8861,7 +8889,7 @@
       "name": "Masco",
       "sector": "Industrials",
       "industry": "Building Products",
-      "marketCap": null
+      "marketCap": 16651395117
     },
     {
       "ticker": "MCD",
@@ -8889,7 +8917,7 @@
       "name": "McDonald's",
       "sector": "Consumer Discretionary",
       "industry": "Restaurants",
-      "marketCap": null
+      "marketCap": 196504588424
     },
     {
       "ticker": "MCHP",
@@ -8917,7 +8945,7 @@
       "name": "Microchip Technology",
       "sector": "Information Technology",
       "industry": "Semiconductors",
-      "marketCap": null
+      "marketCap": 33709211456
     },
     {
       "ticker": "MCK",
@@ -8945,7 +8973,7 @@
       "name": "McKesson Corporation",
       "sector": "Health Care",
       "industry": "Health Care Distributors",
-      "marketCap": null
+      "marketCap": 124305262728
     },
     {
       "ticker": "MCO",
@@ -8973,7 +9001,7 @@
       "name": "Moody's Corporation",
       "sector": "Financials",
       "industry": "Financial Exchanges & Data",
-      "marketCap": null
+      "marketCap": 83225655899
     },
     {
       "ticker": "MDLZ",
@@ -9001,7 +9029,7 @@
       "name": "Mondelez International",
       "sector": "Consumer Staples",
       "industry": "Packaged Foods & Meats",
-      "marketCap": null
+      "marketCap": 84760537857
     },
     {
       "ticker": "MDT",
@@ -9029,7 +9057,7 @@
       "name": "Medtronic",
       "sector": "Health Care",
       "industry": "Health Care Equipment",
-      "marketCap": null
+      "marketCap": 121185523698
     },
     {
       "ticker": "MET",
@@ -9057,7 +9085,7 @@
       "name": "MetLife",
       "sector": "Financials",
       "industry": "Life & Health Insurance",
-      "marketCap": null
+      "marketCap": 63384674542
     },
     {
       "ticker": "META",
@@ -9085,7 +9113,7 @@
       "name": "Meta Platforms",
       "sector": "Communication Services",
       "industry": "Interactive Media & Services",
-      "marketCap": null
+      "marketCap": 1402801810323
     },
     {
       "ticker": "MGM",
@@ -9113,7 +9141,7 @@
       "name": "MGM Resorts",
       "sector": "Consumer Discretionary",
       "industry": "Casinos & Gaming",
-      "marketCap": null
+      "marketCap": 8789586402
     },
     {
       "ticker": "MKC",
@@ -9141,7 +9169,7 @@
       "name": "McCormick & Company",
       "sector": "Consumer Staples",
       "industry": "Packaged Foods & Meats",
-      "marketCap": null
+      "marketCap": 12253633346
     },
     {
       "ticker": "MLM",
@@ -9169,7 +9197,7 @@
       "name": "Martin Marietta Materials",
       "sector": "Materials",
       "industry": "Construction Materials",
-      "marketCap": null
+      "marketCap": 38695567688
     },
     {
       "ticker": "MMM",
@@ -9197,7 +9225,7 @@
       "name": "3M",
       "sector": "Industrials",
       "industry": "Industrial Conglomerates",
-      "marketCap": null
+      "marketCap": 98199288242
     },
     {
       "ticker": "MNST",
@@ -9225,7 +9253,7 @@
       "name": "Monster Beverage",
       "sector": "Consumer Staples",
       "industry": "Soft Drinks & Non-alcoholic Beverages",
-      "marketCap": null
+      "marketCap": 82939780135
     },
     {
       "ticker": "MO",
@@ -9253,7 +9281,7 @@
       "name": "Altria",
       "sector": "Consumer Staples",
       "industry": "Tobacco",
-      "marketCap": null
+      "marketCap": 127136483413
     },
     {
       "ticker": "MOS",
@@ -9281,7 +9309,7 @@
       "name": "Mosaic Company (The)",
       "sector": "Materials",
       "industry": "Fertilizers & Agricultural Chemicals",
-      "marketCap": null
+      "marketCap": 6685513864
     },
     {
       "ticker": "MPC",
@@ -9309,7 +9337,7 @@
       "name": "Marathon Petroleum",
       "sector": "Energy",
       "industry": "Oil & Gas Refining & Marketing",
-      "marketCap": null
+      "marketCap": 101190986539
     },
     {
       "ticker": "MPWR",
@@ -9337,7 +9365,7 @@
       "name": "Monolithic Power Systems",
       "sector": "Information Technology",
       "industry": "Semiconductors",
-      "marketCap": null
+      "marketCap": 64171372799
     },
     {
       "ticker": "MRK",
@@ -9365,7 +9393,7 @@
       "name": "Merck & Co.",
       "sector": "Health Care",
       "industry": "Pharmaceuticals",
-      "marketCap": null
+      "marketCap": 350459327006
     },
     {
       "ticker": "MRNA",
@@ -9393,7 +9421,7 @@
       "name": "Moderna",
       "sector": "Health Care",
       "industry": "Biotechnology",
-      "marketCap": null
+      "marketCap": 98646593705
     },
     {
       "ticker": "MRSH",
@@ -9421,7 +9449,7 @@
       "name": "Marsh McLennan",
       "sector": "Financials",
       "industry": "Insurance Brokers",
-      "marketCap": null
+      "marketCap": 102116701723
     },
     {
       "ticker": "MS",
@@ -9449,7 +9477,7 @@
       "name": "Morgan Stanley",
       "sector": "Financials",
       "industry": "Investment Banking & Brokerage",
-      "marketCap": null
+      "marketCap": 269046740482
     },
     {
       "ticker": "MSCI",
@@ -9477,7 +9505,7 @@
       "name": "MSCI Inc.",
       "sector": "Financials",
       "industry": "Financial Exchanges & Data",
-      "marketCap": null
+      "marketCap": 45629870000
     },
     {
       "ticker": "MSFT",
@@ -9505,7 +9533,7 @@
       "name": "Microsoft",
       "sector": "Information Technology",
       "industry": "Systems Software",
-      "marketCap": null
+      "marketCap": 3618041985734
     },
     {
       "ticker": "MSI",
@@ -9533,7 +9561,7 @@
       "name": "Motorola Solutions",
       "sector": "Information Technology",
       "industry": "Communications Equipment",
-      "marketCap": null
+      "marketCap": 90396331695
     },
     {
       "ticker": "MTB",
@@ -9561,7 +9589,7 @@
       "name": "M&T Bank",
       "sector": "Financials",
       "industry": "Regional Banks",
-      "marketCap": null
+      "marketCap": 30712180793
     },
     {
       "ticker": "MTD",
@@ -9589,7 +9617,7 @@
       "name": "Mettler Toledo",
       "sector": "Health Care",
       "industry": "Life Sciences Tools & Services",
-      "marketCap": null
+      "marketCap": 33881713685
     },
     {
       "ticker": "MU",
@@ -9617,7 +9645,7 @@
       "name": "Micron Technology",
       "sector": "Information Technology",
       "industry": "Semiconductors",
-      "marketCap": null
+      "marketCap": 783626745753
     },
     {
       "ticker": "NCLH",
@@ -9645,7 +9673,7 @@
       "name": "Norwegian Cruise Line Holdings",
       "sector": "Consumer Discretionary",
       "industry": "Hotels, Resorts & Cruise Lines",
-      "marketCap": null
+      "marketCap": 8046505796
     },
     {
       "ticker": "NDAQ",
@@ -9673,7 +9701,7 @@
       "name": "Nasdaq, Inc.",
       "sector": "Financials",
       "industry": "Financial Exchanges & Data",
-      "marketCap": null
+      "marketCap": 60701825704
     },
     {
       "ticker": "NDSN",
@@ -9701,7 +9729,7 @@
       "name": "Nordson Corporation",
       "sector": "Industrials",
       "industry": "Industrial Machinery & Supplies & Components",
-      "marketCap": null
+      "marketCap": 18107218741
     },
     {
       "ticker": "NEE",
@@ -9729,7 +9757,7 @@
       "name": "NextEra Energy",
       "sector": "Utilities",
       "industry": "Multi-Utilities",
-      "marketCap": null
+      "marketCap": 178271014165
     },
     {
       "ticker": "NEM",
@@ -9757,7 +9785,7 @@
       "name": "Newmont",
       "sector": "Materials",
       "industry": "Gold",
-      "marketCap": null
+      "marketCap": 109697232608
     },
     {
       "ticker": "NFLX",
@@ -9785,7 +9813,7 @@
       "name": "Netflix",
       "sector": "Communication Services",
       "industry": "Movies & Entertainment",
-      "marketCap": null
+      "marketCap": 252867549106
     },
     {
       "ticker": "NI",
@@ -9813,7 +9841,7 @@
       "name": "NiSource",
       "sector": "Utilities",
       "industry": "Multi-Utilities",
-      "marketCap": null
+      "marketCap": 21594682262
     },
     {
       "ticker": "NKE",
@@ -9841,7 +9869,7 @@
       "name": "Nike, Inc.",
       "sector": "Consumer Discretionary",
       "industry": "Apparel, Accessories & Luxury Goods",
-      "marketCap": null
+      "marketCap": 43666217462
     },
     {
       "ticker": "NOC",
@@ -9869,7 +9897,7 @@
       "name": "Northrop Grumman",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "marketCap": null
+      "marketCap": 79355802910
     },
     {
       "ticker": "NOW",
@@ -9897,7 +9925,7 @@
       "name": "ServiceNow",
       "sector": "Information Technology",
       "industry": "Systems Software",
-      "marketCap": null
+      "marketCap": 94118313560
     },
     {
       "ticker": "NRG",
@@ -9925,7 +9953,7 @@
       "name": "NRG Energy",
       "sector": "Utilities",
       "industry": "Independent Power Producers & Energy Traders",
-      "marketCap": null
+      "marketCap": 20183045008
     },
     {
       "ticker": "NSC",
@@ -9953,7 +9981,7 @@
       "name": "Norfolk Southern",
       "sector": "Industrials",
       "industry": "Rail Transportation",
-      "marketCap": null
+      "marketCap": 73431686987
     },
     {
       "ticker": "NTAP",
@@ -9981,7 +10009,7 @@
       "name": "NetApp",
       "sector": "Information Technology",
       "industry": "Technology Hardware, Storage & Peripherals",
-      "marketCap": null
+      "marketCap": 33234095645
     },
     {
       "ticker": "NTRS",
@@ -10009,7 +10037,7 @@
       "name": "Northern Trust",
       "sector": "Financials",
       "industry": "Asset Management & Custody Banks",
-      "marketCap": null
+      "marketCap": 30617965104
     },
     {
       "ticker": "NUE",
@@ -10037,7 +10065,7 @@
       "name": "Nucor",
       "sector": "Materials",
       "industry": "Steel",
-      "marketCap": null
+      "marketCap": 58231299099
     },
     {
       "ticker": "NVDA",
@@ -10065,7 +10093,7 @@
       "name": "Nvidia",
       "sector": "Information Technology",
       "industry": "Semiconductors",
-      "marketCap": null
+      "marketCap": 3683624850000
     },
     {
       "ticker": "NVR",
@@ -10093,7 +10121,7 @@
       "name": "NVR, Inc.",
       "sector": "Consumer Discretionary",
       "industry": "Homebuilding",
-      "marketCap": null
+      "marketCap": 15500428371
     },
     {
       "ticker": "NWS",
@@ -10121,7 +10149,7 @@
       "name": "News Corp (Class B)",
       "sector": "Communication Services",
       "industry": "Publishing",
-      "marketCap": null
+      "marketCap": 5078794249
     },
     {
       "ticker": "NWSA",
@@ -10149,7 +10177,7 @@
       "name": "News Corp (Class A)",
       "sector": "Communication Services",
       "industry": "Publishing",
-      "marketCap": null
+      "marketCap": 9241156745
     },
     {
       "ticker": "NXPI",
@@ -10177,7 +10205,7 @@
       "name": "NXP Semiconductors",
       "sector": "Information Technology",
       "industry": "Semiconductors",
-      "marketCap": null
+      "marketCap": 64966657657
     },
     {
       "ticker": "O",
@@ -10205,7 +10233,7 @@
       "name": "Realty Income",
       "sector": "Real Estate",
       "industry": "Retail REITs",
-      "marketCap": null
+      "marketCap": 56698444001
     },
     {
       "ticker": "ODFL",
@@ -10233,7 +10261,7 @@
       "name": "Old Dominion",
       "sector": "Industrials",
       "industry": "Cargo Ground Transportation",
-      "marketCap": null
+      "marketCap": 36240355548
     },
     {
       "ticker": "OKE",
@@ -10261,7 +10289,7 @@
       "name": "Oneok",
       "sector": "Energy",
       "industry": "Oil & Gas Storage & Transportation",
-      "marketCap": null
+      "marketCap": 55416593412
     },
     {
       "ticker": "OMC",
@@ -10289,7 +10317,7 @@
       "name": "Omnicom Group",
       "sector": "Communication Services",
       "industry": "Advertising",
-      "marketCap": null
+      "marketCap": 24692695854
     },
     {
       "ticker": "ON",
@@ -10317,7 +10345,7 @@
       "name": "ON Semiconductor",
       "sector": "Information Technology",
       "industry": "Semiconductors",
-      "marketCap": null
+      "marketCap": 26584237753
     },
     {
       "ticker": "ORCL",
@@ -10345,7 +10373,7 @@
       "name": "Oracle Corporation",
       "sector": "Information Technology",
       "industry": "Application Software",
-      "marketCap": null
+      "marketCap": 344319676600
     },
     {
       "ticker": "ORLY",
@@ -10373,7 +10401,7 @@
       "name": "O\u2019Reilly Automotive",
       "sector": "Consumer Discretionary",
       "industry": "Automotive Retail",
-      "marketCap": null
+      "marketCap": 75873810141
     },
     {
       "ticker": "OTIS",
@@ -10401,7 +10429,7 @@
       "name": "Otis Worldwide",
       "sector": "Industrials",
       "industry": "Industrial Machinery & Supplies & Components",
-      "marketCap": null
+      "marketCap": 29950496057
     },
     {
       "ticker": "OXY",
@@ -10429,7 +10457,7 @@
       "name": "Occidental Petroleum",
       "sector": "Energy",
       "industry": "Oil & Gas Exploration & Production",
-      "marketCap": null
+      "marketCap": 55124197291
     },
     {
       "ticker": "PANW",
@@ -10457,7 +10485,7 @@
       "name": "Palo Alto Networks",
       "sector": "Information Technology",
       "industry": "Systems Software",
-      "marketCap": null
+      "marketCap": 331651160000
     },
     {
       "ticker": "PAYX",
@@ -10485,7 +10513,7 @@
       "name": "Paychex",
       "sector": "Industrials",
       "industry": "Human Resource & Employment Services",
-      "marketCap": null
+      "marketCap": 41044548536
     },
     {
       "ticker": "PCAR",
@@ -10513,7 +10541,7 @@
       "name": "Paccar",
       "sector": "Industrials",
       "industry": "Construction Machinery & Heavy Transportation Equipment",
-      "marketCap": null
+      "marketCap": 56625648133
     },
     {
       "ticker": "PCG",
@@ -10541,7 +10569,7 @@
       "name": "PG&E Corporation",
       "sector": "Utilities",
       "industry": "Multi-Utilities",
-      "marketCap": null
+      "marketCap": 31538793346
     },
     {
       "ticker": "PEG",
@@ -10569,7 +10597,7 @@
       "name": "Public Service Enterprise Group",
       "sector": "Utilities",
       "industry": "Electric Utilities",
-      "marketCap": null
+      "marketCap": 37209190724
     },
     {
       "ticker": "PEP",
@@ -10597,7 +10625,7 @@
       "name": "PepsiCo",
       "sector": "Consumer Staples",
       "industry": "Soft Drinks & Non-alcoholic Beverages",
-      "marketCap": null
+      "marketCap": 193768155871
     },
     {
       "ticker": "PFE",
@@ -10625,7 +10653,7 @@
       "name": "Pfizer",
       "sector": "Health Care",
       "industry": "Pharmaceuticals",
-      "marketCap": null
+      "marketCap": 162958818226
     },
     {
       "ticker": "PFG",
@@ -10653,7 +10681,7 @@
       "name": "Principal Financial Group",
       "sector": "Financials",
       "industry": "Life & Health Insurance",
-      "marketCap": null
+      "marketCap": 23359287605
     },
     {
       "ticker": "PG",
@@ -10681,7 +10709,7 @@
       "name": "Procter & Gamble",
       "sector": "Consumer Staples",
       "industry": "Personal Care Products",
-      "marketCap": null
+      "marketCap": 400883772413
     },
     {
       "ticker": "PGR",
@@ -10709,7 +10737,7 @@
       "name": "Progressive Corporation",
       "sector": "Financials",
       "industry": "Property & Casualty Insurance",
-      "marketCap": null
+      "marketCap": 133829982000
     },
     {
       "ticker": "PH",
@@ -10737,7 +10765,7 @@
       "name": "Parker Hannifin",
       "sector": "Industrials",
       "industry": "Industrial Machinery & Supplies & Components",
-      "marketCap": null
+      "marketCap": 117380984529
     },
     {
       "ticker": "PHM",
@@ -10765,7 +10793,7 @@
       "name": "PulteGroup",
       "sector": "Consumer Discretionary",
       "industry": "Homebuilding",
-      "marketCap": null
+      "marketCap": 23997549251
     },
     {
       "ticker": "PKG",
@@ -10793,7 +10821,7 @@
       "name": "Packaging Corporation of America",
       "sector": "Materials",
       "industry": "Paper & Plastic Packaging Products & Materials",
-      "marketCap": null
+      "marketCap": 22458091198
     },
     {
       "ticker": "PLD",
@@ -10821,7 +10849,7 @@
       "name": "Prologis",
       "sector": "Real Estate",
       "industry": "Industrial REITs",
-      "marketCap": null
+      "marketCap": 120410986840
     },
     {
       "ticker": "PLTR",
@@ -10849,7 +10877,7 @@
       "name": "Palantir Technologies",
       "sector": "Information Technology",
       "industry": "Application Software",
-      "marketCap": null
+      "marketCap": 388426112370
     },
     {
       "ticker": "PM",
@@ -10877,7 +10905,7 @@
       "name": "Philip Morris International",
       "sector": "Consumer Staples",
       "industry": "Tobacco",
-      "marketCap": null
+      "marketCap": 285171633881
     },
     {
       "ticker": "PNC",
@@ -10905,7 +10933,7 @@
       "name": "PNC Financial Services",
       "sector": "Financials",
       "industry": "Diversified Banks",
-      "marketCap": null
+      "marketCap": 87303065320
     },
     {
       "ticker": "PNR",
@@ -10933,7 +10961,7 @@
       "name": "Pentair",
       "sector": "Industrials",
       "industry": "Industrial Machinery & Supplies & Components",
-      "marketCap": null
+      "marketCap": 11434468324
     },
     {
       "ticker": "PNW",
@@ -10961,7 +10989,7 @@
       "name": "Pinnacle West Capital",
       "sector": "Utilities",
       "industry": "Multi-Utilities",
-      "marketCap": null
+      "marketCap": 12507964562
     },
     {
       "ticker": "PODD",
@@ -10989,7 +11017,7 @@
       "name": "Insulet Corporation",
       "sector": "Health Care",
       "industry": "Health Care Equipment",
-      "marketCap": null
+      "marketCap": 9558636014
     },
     {
       "ticker": "POOL",
@@ -11017,7 +11045,7 @@
       "name": "Pool Corporation",
       "sector": "Consumer Discretionary",
       "industry": "Distributors",
-      "marketCap": null
+      "marketCap": 7773128960
     },
     {
       "ticker": "PPG",
@@ -11045,7 +11073,7 @@
       "name": "PPG Industries",
       "sector": "Materials",
       "industry": "Specialty Chemicals",
-      "marketCap": null
+      "marketCap": 27437989000
     },
     {
       "ticker": "PPL",
@@ -11073,7 +11101,7 @@
       "name": "PPL Corporation",
       "sector": "Utilities",
       "industry": "Electric Utilities",
-      "marketCap": null
+      "marketCap": 26444031092
     },
     {
       "ticker": "PRU",
@@ -11101,7 +11129,7 @@
       "name": "Prudential Financial",
       "sector": "Financials",
       "industry": "Life & Health Insurance",
-      "marketCap": null
+      "marketCap": 41629910000
     },
     {
       "ticker": "PSA",
@@ -11129,7 +11157,7 @@
       "name": "Public Storage",
       "sector": "Real Estate",
       "industry": "Self-Storage REITs",
-      "marketCap": null
+      "marketCap": 62246895034
     },
     {
       "ticker": "PSX",
@@ -11157,7 +11185,7 @@
       "name": "Phillips 66",
       "sector": "Energy",
       "industry": "Oil & Gas Refining & Marketing",
-      "marketCap": null
+      "marketCap": 95926595263
     },
     {
       "ticker": "PTC",
@@ -11185,7 +11213,7 @@
       "name": "PTC Inc.",
       "sector": "Information Technology",
       "industry": "Application Software",
-      "marketCap": null
+      "marketCap": 21425727812
     },
     {
       "ticker": "PWR",
@@ -11213,7 +11241,7 @@
       "name": "Quanta Services",
       "sector": "Industrials",
       "industry": "Construction & Engineering",
-      "marketCap": null
+      "marketCap": 89841247706
     },
     {
       "ticker": "PYPL",
@@ -11241,7 +11269,7 @@
       "name": "PayPal",
       "sector": "Financials",
       "industry": "Transaction & Payment Processing Services",
-      "marketCap": null
+      "marketCap": 49141744909
     },
     {
       "ticker": "QCOM",
@@ -11269,7 +11297,7 @@
       "name": "Qualcomm",
       "sector": "Information Technology",
       "industry": "Semiconductors",
-      "marketCap": null
+      "marketCap": 182681100000
     },
     {
       "ticker": "RCL",
@@ -11297,7 +11325,7 @@
       "name": "Royal Caribbean Group",
       "sector": "Consumer Discretionary",
       "industry": "Hotels, Resorts & Cruise Lines",
-      "marketCap": null
+      "marketCap": 85839443960
     },
     {
       "ticker": "REG",
@@ -11325,7 +11353,7 @@
       "name": "Regency Centers",
       "sector": "Real Estate",
       "industry": "Retail REITs",
-      "marketCap": null
+      "marketCap": 13527449511
     },
     {
       "ticker": "REGN",
@@ -11353,7 +11381,7 @@
       "name": "Regeneron Pharmaceuticals",
       "sector": "Health Care",
       "industry": "Biotechnology",
-      "marketCap": null
+      "marketCap": 98541139324
     },
     {
       "ticker": "RF",
@@ -11381,7 +11409,7 @@
       "name": "Regions Financial Corporation",
       "sector": "Financials",
       "industry": "Regional Banks",
-      "marketCap": null
+      "marketCap": 23547025211
     },
     {
       "ticker": "RJF",
@@ -11409,7 +11437,7 @@
       "name": "Raymond James Financial",
       "sector": "Financials",
       "industry": "Investment Banking & Brokerage",
-      "marketCap": null
+      "marketCap": 31239901347
     },
     {
       "ticker": "RL",
@@ -11437,7 +11465,7 @@
       "name": "Ralph Lauren Corporation",
       "sector": "Consumer Discretionary",
       "industry": "Apparel, Accessories & Luxury Goods",
-      "marketCap": null
+      "marketCap": 14952192344
     },
     {
       "ticker": "RMD",
@@ -11465,7 +11493,7 @@
       "name": "ResMed",
       "sector": "Health Care",
       "industry": "Health Care Equipment",
-      "marketCap": null
+      "marketCap": 33645171383
     },
     {
       "ticker": "ROK",
@@ -11493,7 +11521,7 @@
       "name": "Rockwell Automation",
       "sector": "Industrials",
       "industry": "Electrical Components & Equipment",
-      "marketCap": null
+      "marketCap": 43429311732
     },
     {
       "ticker": "ROL",
@@ -11521,7 +11549,7 @@
       "name": "Rollins, Inc.",
       "sector": "Industrials",
       "industry": "Environmental & Facilities Services",
-      "marketCap": null
+      "marketCap": 17921917547
     },
     {
       "ticker": "ROP",
@@ -11549,7 +11577,7 @@
       "name": "Roper Technologies",
       "sector": "Information Technology",
       "industry": "Electronic Equipment & Instruments",
-      "marketCap": null
+      "marketCap": 47749423878
     },
     {
       "ticker": "ROST",
@@ -11577,7 +11605,7 @@
       "name": "Ross Stores",
       "sector": "Consumer Discretionary",
       "industry": "Apparel Retail",
-      "marketCap": null
+      "marketCap": 69164792846
     },
     {
       "ticker": "RSG",
@@ -11605,7 +11633,7 @@
       "name": "Republic Services",
       "sector": "Industrials",
       "industry": "Environmental & Facilities Services",
-      "marketCap": null
+      "marketCap": 76686939849
     },
     {
       "ticker": "RTX",
@@ -11633,7 +11661,7 @@
       "name": "RTX Corporation",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "marketCap": null
+      "marketCap": 268565657862
     },
     {
       "ticker": "RVTY",
@@ -11661,7 +11689,7 @@
       "name": "Revvity",
       "sector": "Health Care",
       "industry": "Health Care Equipment",
-      "marketCap": null
+      "marketCap": 17176739152
     },
     {
       "ticker": "SBAC",
@@ -11689,7 +11717,7 @@
       "name": "SBA Communications",
       "sector": "Real Estate",
       "industry": "Telecom Tower REITs",
-      "marketCap": null
+      "marketCap": 18602801960
     },
     {
       "ticker": "SBUX",
@@ -11717,7 +11745,7 @@
       "name": "Starbucks",
       "sector": "Consumer Discretionary",
       "industry": "Restaurants",
-      "marketCap": null
+      "marketCap": 124567326000
     },
     {
       "ticker": "SCHW",
@@ -11745,7 +11773,7 @@
       "name": "Charles Schwab Corporation",
       "sector": "Financials",
       "industry": "Investment Banking & Brokerage",
-      "marketCap": null
+      "marketCap": 161934042883
     },
     {
       "ticker": "SHW",
@@ -11773,7 +11801,7 @@
       "name": "Sherwin-Williams",
       "sector": "Materials",
       "industry": "Specialty Chemicals",
-      "marketCap": null
+      "marketCap": 86865407168
     },
     {
       "ticker": "SJM",
@@ -11801,7 +11829,7 @@
       "name": "J.M. Smucker Company (The)",
       "sector": "Consumer Staples",
       "industry": "Packaged Foods & Meats",
-      "marketCap": null
+      "marketCap": 13952873251
     },
     {
       "ticker": "SLB",
@@ -11829,7 +11857,7 @@
       "name": "Schlumberger",
       "sector": "Energy",
       "industry": "Oil & Gas Equipment & Services",
-      "marketCap": null
+      "marketCap": 72945383474
     },
     {
       "ticker": "SMCI",
@@ -11857,7 +11885,7 @@
       "name": "Supermicro",
       "sector": "Information Technology",
       "industry": "Technology Hardware, Storage & Peripherals",
-      "marketCap": null
+      "marketCap": 15676426787
     },
     {
       "ticker": "SNA",
@@ -11885,27 +11913,27 @@
       "name": "Snap-on",
       "sector": "Industrials",
       "industry": "Industrial Machinery & Supplies & Components",
-      "marketCap": null
+      "marketCap": 18501672464
     },
     {
       "ticker": "SNDK",
-      "price": 94.39,
-      "ma50": 170.69,
-      "ma200": 160.69,
+      "price": 89.83,
+      "ma50": 156.45,
+      "ma200": 160.95,
       "above50": false,
       "above200": false,
-      "return1d": -2.71,
-      "return1w": -14.67,
-      "return1m": -40.11,
-      "return3m": -49.42,
-      "returnYtd": 174.36,
-      "return12m": 207.03,
-      "returnFromLow": 0.0,
-      "vsSpx1d": -3.36,
-      "vsSpx1w": -16.16,
-      "vsSpx1m": -37.01,
-      "vsSpxYtd": 167.27,
-      "vsSpx12m": 200.2,
+      "return1d": 5.24,
+      "return1w": 2.42,
+      "return1m": -37.56,
+      "return3m": -53.24,
+      "returnYtd": 161.1,
+      "return12m": 221.86,
+      "returnFromLow": 13.36,
+      "vsSpx1d": 4.59,
+      "vsSpx1w": 0.93,
+      "vsSpx1m": -34.45,
+      "vsSpxYtd": 154.01,
+      "vsSpx12m": 215.03,
       "high52": 291.88,
       "low52": 24.3,
       "newHigh": false,
@@ -11913,7 +11941,7 @@
       "name": "Sandisk",
       "sector": "Information Technology",
       "industry": "Technology Hardware, Storage & Peripherals",
-      "marketCap": null
+      "marketCap": 102254829263
     },
     {
       "ticker": "SNPS",
@@ -11941,7 +11969,7 @@
       "name": "Synopsys",
       "sector": "Information Technology",
       "industry": "Application Software",
-      "marketCap": null
+      "marketCap": 81903586133
     },
     {
       "ticker": "SO",
@@ -11969,7 +11997,7 @@
       "name": "Southern Company",
       "sector": "Utilities",
       "industry": "Electric Utilities",
-      "marketCap": null
+      "marketCap": 109906241137
     },
     {
       "ticker": "SOLV",
@@ -11997,7 +12025,7 @@
       "name": "Solventum",
       "sector": "Health Care",
       "industry": "Health Care Technology",
-      "marketCap": null
+      "marketCap": 14624790986
     },
     {
       "ticker": "SPG",
@@ -12025,7 +12053,7 @@
       "name": "Simon Property Group",
       "sector": "Real Estate",
       "industry": "Retail REITs",
-      "marketCap": null
+      "marketCap": 75211086093
     },
     {
       "ticker": "SPGI",
@@ -12053,7 +12081,7 @@
       "name": "S&P Global",
       "sector": "Financials",
       "industry": "Financial Exchanges & Data",
-      "marketCap": null
+      "marketCap": 133948295000
     },
     {
       "ticker": "SRE",
@@ -12081,7 +12109,7 @@
       "name": "Sempra",
       "sector": "Utilities",
       "industry": "Multi-Utilities",
-      "marketCap": null
+      "marketCap": 51583870946
     },
     {
       "ticker": "STE",
@@ -12109,7 +12137,7 @@
       "name": "Steris",
       "sector": "Health Care",
       "industry": "Health Care Equipment",
-      "marketCap": null
+      "marketCap": 25051669019
     },
     {
       "ticker": "STLD",
@@ -12137,7 +12165,7 @@
       "name": "Steel Dynamics",
       "sector": "Materials",
       "industry": "Steel",
-      "marketCap": null
+      "marketCap": 31211049697
     },
     {
       "ticker": "STT",
@@ -12165,7 +12193,7 @@
       "name": "State Street Corporation",
       "sector": "Financials",
       "industry": "Asset Management & Custody Banks",
-      "marketCap": null
+      "marketCap": 44571825004
     },
     {
       "ticker": "STX",
@@ -12193,7 +12221,7 @@
       "name": "Seagate Technology",
       "sector": "Information Technology",
       "industry": "Technology Hardware, Storage & Peripherals",
-      "marketCap": null
+      "marketCap": 129378345421
     },
     {
       "ticker": "STZ",
@@ -12221,7 +12249,7 @@
       "name": "Constellation Brands",
       "sector": "Consumer Staples",
       "industry": "Distillers & Vintners",
-      "marketCap": null
+      "marketCap": 23579501148
     },
     {
       "ticker": "SW",
@@ -12249,7 +12277,7 @@
       "name": "Smurfit Westrock",
       "sector": "Materials",
       "industry": "Paper & Plastic Packaging Products & Materials",
-      "marketCap": null
+      "marketCap": 22680546442
     },
     {
       "ticker": "SWK",
@@ -12277,7 +12305,7 @@
       "name": "Stanley Black & Decker",
       "sector": "Industrials",
       "industry": "Industrial Machinery & Supplies & Components",
-      "marketCap": null
+      "marketCap": 16375915369
     },
     {
       "ticker": "SWKS",
@@ -12305,7 +12333,7 @@
       "name": "Skyworks Solutions",
       "sector": "Information Technology",
       "industry": "Semiconductors",
-      "marketCap": null
+      "marketCap": 19990825254
     },
     {
       "ticker": "SYF",
@@ -12333,7 +12361,7 @@
       "name": "Synchrony Financial",
       "sector": "Financials",
       "industry": "Consumer Finance",
-      "marketCap": null
+      "marketCap": 21237811042
     },
     {
       "ticker": "SYK",
@@ -12361,7 +12389,7 @@
       "name": "Stryker Corporation",
       "sector": "Health Care",
       "industry": "Health Care Equipment",
-      "marketCap": null
+      "marketCap": 124409820107
     },
     {
       "ticker": "SYY",
@@ -12389,7 +12417,7 @@
       "name": "Sysco",
       "sector": "Consumer Staples",
       "industry": "Food Distributors",
-      "marketCap": null
+      "marketCap": 40060994123
     },
     {
       "ticker": "T",
@@ -12417,7 +12445,7 @@
       "name": "AT&T",
       "sector": "Communication Services",
       "industry": "Integrated Telecommunication Services",
-      "marketCap": null
+      "marketCap": 155612536302
     },
     {
       "ticker": "TAP",
@@ -12445,7 +12473,7 @@
       "name": "Molson Coors Beverage Company",
       "sector": "Consumer Staples",
       "industry": "Brewers",
-      "marketCap": null
+      "marketCap": 6784022330
     },
     {
       "ticker": "TDG",
@@ -12473,7 +12501,7 @@
       "name": "TransDigm Group",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "marketCap": null
+      "marketCap": 64664936132
     },
     {
       "ticker": "TDY",
@@ -12501,7 +12529,7 @@
       "name": "Teledyne Technologies",
       "sector": "Information Technology",
       "industry": "Electronic Equipment & Instruments",
-      "marketCap": null
+      "marketCap": 29866125528
     },
     {
       "ticker": "TECH",
@@ -12529,7 +12557,7 @@
       "name": "Bio-Techne",
       "sector": "Health Care",
       "industry": "Life Sciences Tools & Services",
-      "marketCap": null
+      "marketCap": 11448772183
     },
     {
       "ticker": "TEL",
@@ -12557,7 +12585,7 @@
       "name": "TE Connectivity",
       "sector": "Information Technology",
       "industry": "Electronic Manufacturing Services",
-      "marketCap": null
+      "marketCap": 61564905129
     },
     {
       "ticker": "TER",
@@ -12585,7 +12613,7 @@
       "name": "Teradyne",
       "sector": "Information Technology",
       "industry": "Semiconductor Materials & Equipment",
-      "marketCap": null
+      "marketCap": 36939116086
     },
     {
       "ticker": "TFC",
@@ -12613,7 +12641,7 @@
       "name": "Truist Financial",
       "sector": "Financials",
       "industry": "Diversified Banks",
-      "marketCap": null
+      "marketCap": 57347670514
     },
     {
       "ticker": "TGT",
@@ -12641,7 +12669,7 @@
       "name": "Target Corporation",
       "sector": "Consumer Staples",
       "industry": "Consumer Staples Merchandise Retail",
-      "marketCap": null
+      "marketCap": 77414378347
     },
     {
       "ticker": "TJX",
@@ -12669,7 +12697,7 @@
       "name": "TJX Companies",
       "sector": "Consumer Discretionary",
       "industry": "Apparel Retail",
-      "marketCap": null
+      "marketCap": 153277741882
     },
     {
       "ticker": "TKO",
@@ -12697,7 +12725,7 @@
       "name": "TKO Group Holdings",
       "sector": "Communication Services",
       "industry": "Movies & Entertainment",
-      "marketCap": null
+      "marketCap": 14317087254
     },
     {
       "ticker": "TMO",
@@ -12725,7 +12753,7 @@
       "name": "Thermo Fisher Scientific",
       "sector": "Health Care",
       "industry": "Life Sciences Tools & Services",
-      "marketCap": null
+      "marketCap": 254877865597
     },
     {
       "ticker": "TMUS",
@@ -12753,7 +12781,7 @@
       "name": "T-Mobile US",
       "sector": "Communication Services",
       "industry": "Wireless Telecommunication Services",
-      "marketCap": null
+      "marketCap": 179122991756
     },
     {
       "ticker": "TPL",
@@ -12781,7 +12809,7 @@
       "name": "Texas Pacific Land Corporation",
       "sector": "Energy",
       "industry": "Oil & Gas Exploration & Production",
-      "marketCap": null
+      "marketCap": 18452107196
     },
     {
       "ticker": "TPR",
@@ -12809,7 +12837,7 @@
       "name": "Tapestry, Inc.",
       "sector": "Consumer Discretionary",
       "industry": "Apparel, Accessories & Luxury Goods",
-      "marketCap": null
+      "marketCap": 25596273604
     },
     {
       "ticker": "TRGP",
@@ -12837,7 +12865,7 @@
       "name": "Targa Resources",
       "sector": "Energy",
       "industry": "Oil & Gas Storage & Transportation",
-      "marketCap": null
+      "marketCap": 62184189008
     },
     {
       "ticker": "TRMB",
@@ -12865,7 +12893,7 @@
       "name": "Trimble Inc.",
       "sector": "Information Technology",
       "industry": "Application Software",
-      "marketCap": null
+      "marketCap": 12578563464
     },
     {
       "ticker": "TROW",
@@ -12893,7 +12921,7 @@
       "name": "T. Rowe Price",
       "sector": "Financials",
       "industry": "Asset Management & Custody Banks",
-      "marketCap": null
+      "marketCap": 22452554027
     },
     {
       "ticker": "TRV",
@@ -12921,7 +12949,7 @@
       "name": "Travelers Companies (The)",
       "sector": "Financials",
       "industry": "Property & Casualty Insurance",
-      "marketCap": null
+      "marketCap": 82724543503
     },
     {
       "ticker": "TSCO",
@@ -12949,7 +12977,7 @@
       "name": "Tractor Supply",
       "sector": "Consumer Discretionary",
       "industry": "Other Specialty Retail",
-      "marketCap": null
+      "marketCap": 20203630962
     },
     {
       "ticker": "TSLA",
@@ -12977,7 +13005,7 @@
       "name": "Tesla, Inc.",
       "sector": "Consumer Discretionary",
       "industry": "Automobile Manufacturers",
-      "marketCap": null
+      "marketCap": 1635374544998
     },
     {
       "ticker": "TSN",
@@ -13005,7 +13033,7 @@
       "name": "Tyson Foods",
       "sector": "Consumer Staples",
       "industry": "Packaged Foods & Meats",
-      "marketCap": null
+      "marketCap": 17239928910
     },
     {
       "ticker": "TT",
@@ -13033,7 +13061,7 @@
       "name": "Trane Technologies",
       "sector": "Industrials",
       "industry": "Building Products",
-      "marketCap": null
+      "marketCap": 90375317787
     },
     {
       "ticker": "TTD",
@@ -13061,7 +13089,7 @@
       "name": "Trade Desk (The)",
       "sector": "Communication Services",
       "industry": "Advertising",
-      "marketCap": null
+      "marketCap": 6274964966
     },
     {
       "ticker": "TTWO",
@@ -13089,7 +13117,7 @@
       "name": "Take-Two Interactive",
       "sector": "Communication Services",
       "industry": "Interactive Home Entertainment",
-      "marketCap": null
+      "marketCap": 44483796883
     },
     {
       "ticker": "TXN",
@@ -13117,7 +13145,7 @@
       "name": "Texas Instruments",
       "sector": "Information Technology",
       "industry": "Semiconductors",
-      "marketCap": null
+      "marketCap": 259912828683
     },
     {
       "ticker": "TXT",
@@ -13145,7 +13173,7 @@
       "name": "Textron",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "marketCap": null
+      "marketCap": 14082220254
     },
     {
       "ticker": "TYL",
@@ -13173,7 +13201,7 @@
       "name": "Tyler Technologies",
       "sector": "Information Technology",
       "industry": "Application Software",
-      "marketCap": null
+      "marketCap": 16507756769
     },
     {
       "ticker": "UAL",
@@ -13201,7 +13229,7 @@
       "name": "United Airlines Holdings",
       "sector": "Industrials",
       "industry": "Passenger Airlines",
-      "marketCap": null
+      "marketCap": 34695470306
     },
     {
       "ticker": "UBER",
@@ -13229,7 +13257,7 @@
       "name": "Uber",
       "sector": "Industrials",
       "industry": "Passenger Ground Transportation",
-      "marketCap": null
+      "marketCap": 134438568928
     },
     {
       "ticker": "UDR",
@@ -13257,7 +13285,7 @@
       "name": "UDR, Inc.",
       "sector": "Real Estate",
       "industry": "Multi-Family Residential REITs",
-      "marketCap": null
+      "marketCap": 11480880137
     },
     {
       "ticker": "UHS",
@@ -13285,7 +13313,7 @@
       "name": "Universal Health Services",
       "sector": "Health Care",
       "industry": "Health Care Facilities",
-      "marketCap": null
+      "marketCap": 9399265565
     },
     {
       "ticker": "ULTA",
@@ -13313,7 +13341,7 @@
       "name": "Ulta Beauty",
       "sector": "Consumer Discretionary",
       "industry": "Other Specialty Retail",
-      "marketCap": null
+      "marketCap": 27783377081
     },
     {
       "ticker": "UNH",
@@ -13341,7 +13369,7 @@
       "name": "UnitedHealth Group",
       "sector": "Health Care",
       "industry": "Managed Health Care",
-      "marketCap": null
+      "marketCap": 318204509844
     },
     {
       "ticker": "UNP",
@@ -13369,7 +13397,7 @@
       "name": "Union Pacific Corporation",
       "sector": "Industrials",
       "industry": "Rail Transportation",
-      "marketCap": null
+      "marketCap": 177716529408
     },
     {
       "ticker": "UPS",
@@ -13397,7 +13425,7 @@
       "name": "United Parcel Service",
       "sector": "Industrials",
       "industry": "Air Freight & Logistics",
-      "marketCap": null
+      "marketCap": 85365723535
     },
     {
       "ticker": "URI",
@@ -13425,7 +13453,7 @@
       "name": "United Rentals",
       "sector": "Industrials",
       "industry": "Trading Companies & Distributors",
-      "marketCap": null
+      "marketCap": 66855055058
     },
     {
       "ticker": "USB",
@@ -13453,7 +13481,7 @@
       "name": "U.S. Bancorp",
       "sector": "Financials",
       "industry": "Diversified Banks",
-      "marketCap": null
+      "marketCap": 91435693851
     },
     {
       "ticker": "V",
@@ -13481,7 +13509,7 @@
       "name": "Visa Inc.",
       "sector": "Financials",
       "industry": "Transaction & Payment Processing Services",
-      "marketCap": null
+      "marketCap": 739367890931
     },
     {
       "ticker": "VEEV",
@@ -13509,7 +13537,7 @@
       "name": "Veeva Systems",
       "sector": "Health Care",
       "industry": "Health Care Technology",
-      "marketCap": null
+      "marketCap": 42881558922
     },
     {
       "ticker": "VICI",
@@ -13537,7 +13565,7 @@
       "name": "Vici Properties",
       "sector": "Real Estate",
       "industry": "Hotel & Resort REITs",
-      "marketCap": null
+      "marketCap": 27075694510
     },
     {
       "ticker": "VLO",
@@ -13565,7 +13593,7 @@
       "name": "Valero Energy",
       "sector": "Energy",
       "industry": "Oil & Gas Refining & Marketing",
-      "marketCap": null
+      "marketCap": 94723086460
     },
     {
       "ticker": "VLTO",
@@ -13593,7 +13621,7 @@
       "name": "Veralto",
       "sector": "Industrials",
       "industry": "Environmental & Facilities Services",
-      "marketCap": null
+      "marketCap": 28955759820
     },
     {
       "ticker": "VMC",
@@ -13621,7 +13649,7 @@
       "name": "Vulcan Materials Company",
       "sector": "Materials",
       "industry": "Construction Materials",
-      "marketCap": null
+      "marketCap": 37337959248
     },
     {
       "ticker": "VRSK",
@@ -13649,7 +13677,7 @@
       "name": "Verisk Analytics",
       "sector": "Industrials",
       "industry": "Research & Consulting Services",
-      "marketCap": null
+      "marketCap": 26075497119
     },
     {
       "ticker": "VRSN",
@@ -13677,7 +13705,7 @@
       "name": "Verisign",
       "sector": "Information Technology",
       "industry": "Internet Services & Infrastructure",
-      "marketCap": null
+      "marketCap": 28996422000
     },
     {
       "ticker": "VRT",
@@ -13705,7 +13733,7 @@
       "name": "Vertiv",
       "sector": "Industrials",
       "industry": "Electrical Components & Equipment",
-      "marketCap": null
+      "marketCap": 72291243438
     },
     {
       "ticker": "VRTX",
@@ -13733,7 +13761,7 @@
       "name": "Vertex Pharmaceuticals",
       "sector": "Health Care",
       "industry": "Biotechnology",
-      "marketCap": null
+      "marketCap": 131264059960
     },
     {
       "ticker": "VST",
@@ -13761,7 +13789,7 @@
       "name": "Vistra Corp.",
       "sector": "Utilities",
       "industry": "Electric Utilities",
-      "marketCap": null
+      "marketCap": 43059003432
     },
     {
       "ticker": "VTR",
@@ -13789,7 +13817,7 @@
       "name": "Ventas",
       "sector": "Real Estate",
       "industry": "Health Care REITs",
-      "marketCap": null
+      "marketCap": 46303479200
     },
     {
       "ticker": "VTRS",
@@ -13817,7 +13845,7 @@
       "name": "Viatris",
       "sector": "Health Care",
       "industry": "Pharmaceuticals",
-      "marketCap": null
+      "marketCap": 23204243714
     },
     {
       "ticker": "VZ",
@@ -13845,7 +13873,7 @@
       "name": "Verizon",
       "sector": "Communication Services",
       "industry": "Integrated Telecommunication Services",
-      "marketCap": null
+      "marketCap": 195832271376
     },
     {
       "ticker": "WAB",
@@ -13873,7 +13901,7 @@
       "name": "Wabtec",
       "sector": "Industrials",
       "industry": "Construction Machinery & Heavy Transportation Equipment",
-      "marketCap": null
+      "marketCap": 49186234798
     },
     {
       "ticker": "WAT",
@@ -13901,7 +13929,7 @@
       "name": "Waters Corporation",
       "sector": "Health Care",
       "industry": "Life Sciences Tools & Services",
-      "marketCap": null
+      "marketCap": 46283687906
     },
     {
       "ticker": "WDAY",
@@ -13929,7 +13957,7 @@
       "name": "Workday, Inc.",
       "sector": "Information Technology",
       "industry": "Application Software",
-      "marketCap": null
+      "marketCap": 34454400000
     },
     {
       "ticker": "WDC",
@@ -13957,7 +13985,7 @@
       "name": "Western Digital",
       "sector": "Information Technology",
       "industry": "Technology Hardware, Storage & Peripherals",
-      "marketCap": null
+      "marketCap": 120393593008
     },
     {
       "ticker": "WEC",
@@ -13985,7 +14013,7 @@
       "name": "WEC Energy Group",
       "sector": "Utilities",
       "industry": "Electric Utilities",
-      "marketCap": null
+      "marketCap": 38784905665
     },
     {
       "ticker": "WELL",
@@ -14013,7 +14041,7 @@
       "name": "Welltower",
       "sector": "Real Estate",
       "industry": "Health Care REITs",
-      "marketCap": null
+      "marketCap": 179991179887
     },
     {
       "ticker": "WFC",
@@ -14041,7 +14069,7 @@
       "name": "Wells Fargo",
       "sector": "Financials",
       "industry": "Diversified Banks",
-      "marketCap": null
+      "marketCap": 244320597300
     },
     {
       "ticker": "WM",
@@ -14069,7 +14097,7 @@
       "name": "Waste Management",
       "sector": "Industrials",
       "industry": "Environmental & Facilities Services",
-      "marketCap": null
+      "marketCap": 97460317911
     },
     {
       "ticker": "WMB",
@@ -14097,7 +14125,7 @@
       "name": "Williams Companies",
       "sector": "Energy",
       "industry": "Oil & Gas Storage & Transportation",
-      "marketCap": null
+      "marketCap": 84588702232
     },
     {
       "ticker": "WMT",
@@ -14125,7 +14153,7 @@
       "name": "Walmart",
       "sector": "Consumer Staples",
       "industry": "Consumer Staples Merchandise Retail",
-      "marketCap": null
+      "marketCap": 1031625023717
     },
     {
       "ticker": "WRB",
@@ -14153,7 +14181,7 @@
       "name": "W. R. Berkley Corporation",
       "sector": "Financials",
       "industry": "Property & Casualty Insurance",
-      "marketCap": null
+      "marketCap": 28885351584
     },
     {
       "ticker": "WSM",
@@ -14181,7 +14209,7 @@
       "name": "Williams-Sonoma, Inc.",
       "sector": "Consumer Discretionary",
       "industry": "Homefurnishing Retail",
-      "marketCap": null
+      "marketCap": 24196620601
     },
     {
       "ticker": "WST",
