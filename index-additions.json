@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-25",
+  "last_updated": "2026-12-05",
   "additions": [
     {
       "ticker": "SN",
       "company": "SharkNinja, Inc.",
       "index": "S&P 500",
       "sector": "Consumer Discretionary",
-      "status": "confirmed",
+      "status": "effective",
       "market_cap_at_addition": 32000000000,
       "announcement_date": "2026-11-23",
       "effective_date": "2026-12-02",
