@@ -4315,34 +4315,6 @@
       "marketCap": 53034316951
     },
     {
-      "ticker": "DASH",
-      "price": 180.59,
-      "ma50": 179.2,
-      "ma200": 180.26,
-      "above50": true,
-      "above200": true,
-      "return1d": 5.37,
-      "return1w": 6.76,
-      "return1m": 0.51,
-      "return3m": -8.44,
-      "returnYtd": -17.84,
-      "return12m": -19.74,
-      "returnFromLow": 18.34,
-      "vsSpx1d": 6.39,
-      "vsSpx1w": 9.21,
-      "vsSpx1m": 2.6,
-      "vsSpxYtd": -23.14,
-      "vsSpx12m": -25.15,
-      "high52": 236.93,
-      "low52": 146.6,
-      "newHigh": false,
-      "newLow": false,
-      "name": "DoorDash",
-      "sector": "Consumer Discretionary",
-      "industry": "Specialized Consumer Services",
-      "marketCap": 74402822839
-    },
-    {
       "ticker": "DD",
       "price": 157.46,
       "ma50": 142.27,
@@ -13720,7 +13692,7 @@
       "name": "Vertex Pharmaceuticals",
       "sector": "Health Care",
       "industry": "Biotechnology",
-      "marketCap": null
+      "marketCap": 138444246887
     },
     {
       "ticker": "VST",
@@ -13832,7 +13804,7 @@
       "name": "Verizon",
       "sector": "Communication Services",
       "industry": "Integrated Telecommunication Services",
-      "marketCap": null
+      "marketCap": 201924830929
     },
     {
       "ticker": "WAB",
@@ -13888,7 +13860,7 @@
       "name": "Waters Corporation",
       "sector": "Health Care",
       "industry": "Life Sciences Tools & Services",
-      "marketCap": null
+      "marketCap": 47339275616
     },
     {
       "ticker": "WDAY",
@@ -13944,7 +13916,7 @@
       "name": "Western Digital",
       "sector": "Information Technology",
       "industry": "Technology Hardware, Storage & Peripherals",
-      "marketCap": 111859022475
+      "marketCap": null
     },
     {
       "ticker": "WEC",
@@ -14112,7 +14084,7 @@
       "name": "Walmart",
       "sector": "Consumer Staples",
       "industry": "Consumer Staples Merchandise Retail",
-      "marketCap": null
+      "marketCap": 995510035576
     },
     {
       "ticker": "WRB",
