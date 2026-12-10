@@ -3026,5 +3026,42 @@
       "url": "https://finance.yahoo.com/markets/article/us-announces-new-tariffs-of-up-to-20-on-china-the-eu-and-12-other-nations-131802359.html",
       "period": "PM"
     }
+  ],
+  "2026-12-09": [
+    {
+      "headline": "Wall Street closed little changed Wednesday after the Fed hike: S&P 500 ended flat, Nasdaq rose about 0.2% and the Dow slipped.",
+      "summary": "Indexes recovered from post-decision dips into the close, showing the widely expected hike was largely priced in.",
+      "source": "Yahoo Finance / StockTitan",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
+      "period": "PM"
+    },
+    {
+      "headline": "The Fed raised its policy rate by 25 bps to a 4.00%-4.25% range and signaled more hikes in 2027.",
+      "summary": "A hawkish path of further tightening raises valuation and growth risks for equities.",
+      "source": "Reuters / Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
+      "period": "PM"
+    },
+    {
+      "headline": "Fed Chair Kevin Warsh said the trends going into the meeting showed 'further action was needed,' shifting focus to projections and tone.",
+      "summary": "The hike was expected, so guidance on the 2027 path drove the market reaction.",
+      "source": "Reuters",
+      "url": "https://investing.com/news/economy-news/analysisinvestors-brace-for-growth-risks-as-fed-signals-more-rate-hikes-5078209",
+      "period": "PM"
+    },
+    {
+      "headline": "Broadcom rose roughly 4% after hours as Q1 revenue guidance topped Wall Street estimates.",
+      "summary": "A strong outlook eases concerns about AI infrastructure spending that have weighed on tech.",
+      "source": "Benzinga / Reuters",
+      "url": null,
+      "period": "PM"
+    },
+    {
+      "headline": "Broadcom shares fell about 2% in premarket trading ahead of earnings amid AI-spending worries.",
+      "summary": "Pre-earnings weakness reflected nervous sentiment in AI names after a tech-led selloff earlier in the week.",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/tech/26/12/63986567/why-is-broadcom-stock-falling-wednesday-2",
+      "period": "PM"
+    }
   ]
 }
