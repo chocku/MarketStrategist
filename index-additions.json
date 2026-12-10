@@ -1,6 +1,45 @@
 {
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-09",
   "additions": [
+    {
+      "ticker": "ANT",
+      "company": "Anthropic, PBC",
+      "index": "Nasdaq-100",
+      "sector": "Information Technology",
+      "status": "confirmed",
+      "market_cap_at_addition": null,
+      "announcement_date": "2026-12-03",
+      "effective_date": "2026-12-21",
+      "return_pct_announcement": 8.0,
+      "price_last_updated": "2026-12-03",
+      "notes": "Confirmed by Nasdaq on Dec 3, 2026 under the Fast Entry rule (top-40 by market cap); effective prior to market open Mon, Dec 21, 2026 as part of the annual reconstitution. No security removed for fast entry, so the index temporarily exceeds 100 names. IPO'd Nov 19, 2026 at $83; closed up ~8% at $121.04 after the announcement (market cap roughly $1.6T). JPMorgan estimates ~$12.7B of passive buying. Full reconstitution results (other adds/removals) due after the close Dec 11. Dec 15 lock-up expiration flagged as a risk. Sector is provisional."
+    },
+    {
+      "ticker": "LNG",
+      "company": "Cheniere Energy, Inc.",
+      "index": "S&P 500",
+      "sector": "Energy",
+      "status": "confirmed",
+      "market_cap_at_addition": null,
+      "announcement_date": "2026-12-04",
+      "effective_date": "2026-12-21",
+      "return_pct_announcement": 4.0,
+      "price_last_updated": "2026-12-04",
+      "notes": "Dec 2026 quarterly S&P 500 rebalance; LNG exporter. Replaces Alexandria Real Estate Equities (ARE), which moves to the S&P SmallCap 600. Shares rose roughly 3.8-4.7% after hours on the announcement (reports vary). Effective prior to market open Mon, Dec 21, 2026."
+    },
+    {
+      "ticker": "ROIV",
+      "company": "Roivant Sciences Ltd.",
+      "index": "S&P 500",
+      "sector": "Health Care",
+      "status": "confirmed",
+      "market_cap_at_addition": null,
+      "announcement_date": "2026-12-04",
+      "effective_date": "2026-12-21",
+      "return_pct_announcement": null,
+      "price_last_updated": "2026-12-04",
+      "notes": "Dec 2026 quarterly S&P 500 rebalance; moves up from the S&P MidCap 400. Replaces Mosaic (MOS), which moves to the S&P SmallCap 600. After-hours move roughly flat (0 to +0.5%). One abbreviated source listed Magnite (MGNI) instead; the full S&P release lists Roivant. Effective prior to market open Mon, Dec 21, 2026."
+    },
     {
       "ticker": "SN",
       "company": "SharkNinja, Inc.",
@@ -13,19 +52,6 @@
       "return_pct_announcement": 1.2,
       "price_last_updated": "2026-11-23",
       "notes": "Off-cycle addition; moves up from the S&P MidCap 400 (member since May 2026) to replace AES Corp. (AES), which is being acquired by a consortium including Global Infrastructure Partners and EQT Infrastructure. Paycom Software (PAYC) replaces SharkNinja in the MidCap 400. Shares rose ~1.2% after hours on the announcement (reports vary, up to ~2.1%). Market cap approximate (~$32B at Nov 23 close). Effective prior to market open Wed, Dec 2, 2026."
-    },
-    {
-      "ticker": "ANT",
-      "company": "Anthropic, PBC",
-      "index": "Nasdaq-100",
-      "sector": "Information Technology",
-      "status": "rumored",
-      "market_cap_at_addition": null,
-      "announcement_date": null,
-      "effective_date": null,
-      "return_pct_announcement": null,
-      "price_last_updated": "2026-11-25",
-      "notes": "Not yet announced by Nasdaq. IPO'd on Nasdaq Nov 19, 2026 at $83/share and is a candidate for the fast-entry rule (top-40 by market cap). Bloomberg reporting (Nov 16, via StockAnalysis) expects an announcement after the close on Dec 11 and entry at the open on Dec 21, 2026. Sector is provisional."
     },
     {
       "ticker": "SPCX",
