@@ -7303,7 +7303,7 @@
       "return1m": 12.15,
       "return3m": 12.53,
       "returnYtd": -1.88,
-      "return12m": -8.52,
+      "return12m": -8.53,
       "returnFromLow": 24.03,
       "vsSpx1d": 1.08,
       "vsSpx1w": 6.3,
@@ -8506,7 +8506,7 @@
       "return1w": -3.8,
       "return1m": -4.57,
       "return3m": 20.5,
-      "returnYtd": 27.58,
+      "returnYtd": 27.57,
       "return12m": 38.71,
       "returnFromLow": 1.7,
       "vsSpx1d": 0.24,
@@ -12304,34 +12304,6 @@
       "marketCap": 14893413996
     },
     {
-      "ticker": "SWKS",
-      "price": 75.41,
-      "ma50": 82.15,
-      "ma200": 70.68,
-      "above50": false,
-      "above200": true,
-      "return1d": -3.72,
-      "return1w": -7.69,
-      "return1m": -13.95,
-      "return3m": -4.86,
-      "returnYtd": 19.53,
-      "return12m": 11.87,
-      "returnFromLow": 2.03,
-      "vsSpx1d": -0.8,
-      "vsSpx1w": -4.25,
-      "vsSpx1m": -6.44,
-      "vsSpxYtd": 16.79,
-      "vsSpx12m": 7.02,
-      "high52": 91.45,
-      "low52": 52.05,
-      "newHigh": false,
-      "newLow": false,
-      "name": "Skyworks Solutions",
-      "sector": "Information Technology",
-      "industry": "Semiconductors",
-      "marketCap": 17710386894
-    },
-    {
       "ticker": "SYF",
       "price": 63.32,
       "ma50": 71.35,
@@ -13953,7 +13925,7 @@
       "name": "Western Digital",
       "sector": "Information Technology",
       "industry": "Technology Hardware, Storage & Peripherals",
-      "marketCap": null
+      "marketCap": 111076686843
     },
     {
       "ticker": "WEC",
@@ -14009,7 +13981,7 @@
       "name": "Welltower",
       "sector": "Real Estate",
       "industry": "Health Care REITs",
-      "marketCap": null
+      "marketCap": 183960009245
     },
     {
       "ticker": "WFC",
@@ -14037,7 +14009,7 @@
       "name": "Wells Fargo",
       "sector": "Financials",
       "industry": "Diversified Banks",
-      "marketCap": null
+      "marketCap": 230572122848
     },
     {
       "ticker": "WM",
@@ -14065,7 +14037,7 @@
       "name": "Waste Management",
       "sector": "Industrials",
       "industry": "Environmental & Facilities Services",
-      "marketCap": null
+      "marketCap": 96406585384
     },
     {
       "ticker": "WMB",
@@ -14093,7 +14065,7 @@
       "name": "Williams Companies",
       "sector": "Energy",
       "industry": "Oil & Gas Storage & Transportation",
-      "marketCap": null
+      "marketCap": 88989415088
     },
     {
       "ticker": "WMT",
@@ -14121,7 +14093,7 @@
       "name": "Walmart",
       "sector": "Consumer Staples",
       "industry": "Consumer Staples Merchandise Retail",
-      "marketCap": null
+      "marketCap": 986799718688
     },
     {
       "ticker": "WRB",
@@ -14149,7 +14121,7 @@
       "name": "W. R. Berkley Corporation",
       "sector": "Financials",
       "industry": "Property & Casualty Insurance",
-      "marketCap": null
+      "marketCap": 28101453296
     },
     {
       "ticker": "WSM",
@@ -14177,7 +14149,7 @@
       "name": "Williams-Sonoma, Inc.",
       "sector": "Consumer Discretionary",
       "industry": "Homefurnishing Retail",
-      "marketCap": null
+      "marketCap": 21442029267
     },
     {
       "ticker": "WST",
@@ -14205,7 +14177,7 @@
       "name": "West Pharmaceutical Services",
       "sector": "Health Care",
       "industry": "Health Care Supplies",
-      "marketCap": null
+      "marketCap": 25426974750
     },
     {
       "ticker": "WTW",
@@ -14233,7 +14205,7 @@
       "name": "Willis Towers Watson",
       "sector": "Financials",
       "industry": "Insurance Brokers",
-      "marketCap": null
+      "marketCap": 31956613037
     },
     {
       "ticker": "WY",
@@ -14261,7 +14233,7 @@
       "name": "Weyerhaeuser",
       "sector": "Real Estate",
       "industry": "Timber REITs",
-      "marketCap": null
+      "marketCap": 14356455920
     },
     {
       "ticker": "WYNN",
@@ -14289,7 +14261,7 @@
       "name": "Wynn Resorts",
       "sector": "Consumer Discretionary",
       "industry": "Casinos & Gaming",
-      "marketCap": null
+      "marketCap": 8558957454
     },
     {
       "ticker": "XEL",
@@ -14317,7 +14289,7 @@
       "name": "Xcel Energy",
       "sector": "Utilities",
       "industry": "Multi-Utilities",
-      "marketCap": null
+      "marketCap": 50002019499
     },
     {
       "ticker": "XOM",
@@ -14345,7 +14317,7 @@
       "name": "ExxonMobil",
       "sector": "Energy",
       "industry": "Integrated Oil & Gas",
-      "marketCap": null
+      "marketCap": 656795605708
     },
     {
       "ticker": "XYL",
@@ -14373,7 +14345,7 @@
       "name": "Xylem Inc.",
       "sector": "Industrials",
       "industry": "Industrial Machinery & Supplies & Components",
-      "marketCap": null
+      "marketCap": 22036760945
     },
     {
       "ticker": "XYZ",
@@ -14401,7 +14373,7 @@
       "name": "Block, Inc.",
       "sector": "Financials",
       "industry": "Transaction & Payment Processing Services",
-      "marketCap": null
+      "marketCap": 40133040200
     },
     {
       "ticker": "YUM",
@@ -14429,7 +14401,7 @@
       "name": "Yum! Brands",
       "sector": "Consumer Discretionary",
       "industry": "Restaurants",
-      "marketCap": null
+      "marketCap": 45056724029
     },
     {
       "ticker": "ZBH",
@@ -14457,7 +14429,7 @@
       "name": "Zimmer Biomet",
       "sector": "Health Care",
       "industry": "Health Care Equipment",
-      "marketCap": null
+      "marketCap": 19790279068
     },
     {
       "ticker": "ZBRA",
@@ -14485,7 +14457,7 @@
       "name": "Zebra Technologies",
       "sector": "Information Technology",
       "industry": "Electronic Equipment & Instruments",
-      "marketCap": null
+      "marketCap": 14401226931
     },
     {
       "ticker": "ZTS",
