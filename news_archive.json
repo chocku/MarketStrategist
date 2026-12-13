@@ -3063,5 +3063,42 @@
       "url": "https://www.benzinga.com/markets/tech/26/12/63986567/why-is-broadcom-stock-falling-wednesday-2",
       "period": "PM"
     }
+  ],
+  "2026-12-11": [
+    {
+      "headline": "S&P 500 rose 0.28% to 7,066.17 and Nasdaq gained 1.09% to 23,587.96 while the Dow slipped 0.31% to 48,993.88, a partial rebound from Thursday's 2.9% rout.",
+      "summary": "Chips led a bounce but the S&P still ended the week down 3.2% (Dow -3.5%, Nasdaq -2.5%), leaving sentiment fragile.",
+      "source": "Yahoo Finance / AP",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html",
+      "period": "PM"
+    },
+    {
+      "headline": "Brent crude fell about 5% to its lowest level since August, dragging energy shares and pulling the Dow lower.",
+      "summary": "Falling oil eased inflation worries and helped stocks stabilize, though it weighed on energy-heavy Dow components.",
+      "source": "BNN Bloomberg / AP",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/",
+      "period": "PM"
+    },
+    {
+      "headline": "The 10-year Treasury yield fell to 4.89% from 4.93% late Thursday as oil declined and investors sought safety.",
+      "summary": "Lower yields offered relief after the hot November CPI (3.7% y/y headline, 2.9% core) that fueled Fed rate-hike fears.",
+      "source": "BNN Bloomberg / AP",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/",
+      "period": "PM"
+    },
+    {
+      "headline": "Chip and airline stocks surged as the Nasdaq 100 gained 1.28% to 26,312.85, with AI shares stabilizing after Nvidia's sharp drop a day earlier.",
+      "summary": "AI-leader stability was key to the index rebound; Nvidia's weakness had been the largest drag on Thursday's sell-off.",
+      "source": "FirstFeed News",
+      "url": "https://firstfeednews.com/2026/12/11/market-closing-bell-dec-11-2026/",
+      "period": "PM"
+    },
+    {
+      "headline": "Markets still price in at least a couple more Fed rate hikes next year, with the VIX holding above 25 and high-yield spreads at six-month wides.",
+      "summary": "Persistent hike expectations and credit stress keep risk appetite subdued despite Friday's bounce.",
+      "source": "TheStreet / Bloomberg",
+      "url": "https://pro.thestreet.com/market-commentary/no-fed-put-and-no-relief-from-cpi-sink-stocks-as-ai-worries-mount",
+      "period": "PM"
+    }
   ]
 }
