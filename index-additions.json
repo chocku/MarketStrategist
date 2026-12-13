@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-12",
   "additions": [
     {
       "ticker": "ANT",
@@ -12,7 +12,59 @@
       "effective_date": "2026-12-21",
       "return_pct_announcement": 8.0,
       "price_last_updated": "2026-12-03",
-      "notes": "Confirmed by Nasdaq on Dec 3, 2026 under the Fast Entry rule (top-40 by market cap); effective prior to market open Mon, Dec 21, 2026 as part of the annual reconstitution. No security removed for fast entry, so the index temporarily exceeds 100 names. IPO'd Nov 19, 2026 at $83; closed up ~8% at $121.04 after the announcement (market cap roughly $1.6T). JPMorgan estimates ~$12.7B of passive buying. Full reconstitution results (other adds/removals) due after the close Dec 11. Dec 15 lock-up expiration flagged as a risk. Sector is provisional."
+      "notes": "Confirmed by Nasdaq on Dec 3, 2026 under the Fast Entry rule (top-40 by market cap); effective prior to market open Mon, Dec 21, 2026 as part of the annual reconstitution. No security removed for fast entry, so the index temporarily exceeds 100 names. IPO'd Nov 19, 2026 at $83; closed up ~8% at $121.04 after the announcement (market cap roughly $1.6T). JPMorgan estimates ~$12.7B of passive buying. Full reconstitution announced Dec 11: also adds GM, HLT, KMB, MDLN; removes ALNY, CRWV, DXCM, MCHP, ODFL. Dec 15 lock-up expiration flagged as a risk. Sector is provisional."
+    },
+    {
+      "ticker": "GM",
+      "company": "General Motors Company",
+      "index": "Nasdaq-100",
+      "sector": "Consumer Discretionary",
+      "status": "confirmed",
+      "market_cap_at_addition": null,
+      "announcement_date": "2026-12-11",
+      "effective_date": "2026-12-21",
+      "return_pct_announcement": null,
+      "price_last_updated": "2026-12-11",
+      "notes": "Dec 2026 annual Nasdaq-100 reconstitution (announced after close Dec 11); effective prior to market open Mon, Dec 21, 2026. Removed in the reconstitution: ALNY, CRWV, DXCM, MCHP, ODFL. Sector is provisional."
+    },
+    {
+      "ticker": "HLT",
+      "company": "Hilton Worldwide Holdings Inc.",
+      "index": "Nasdaq-100",
+      "sector": "Consumer Discretionary",
+      "status": "confirmed",
+      "market_cap_at_addition": null,
+      "announcement_date": "2026-12-11",
+      "effective_date": "2026-12-21",
+      "return_pct_announcement": null,
+      "price_last_updated": "2026-12-11",
+      "notes": "Dec 2026 annual Nasdaq-100 reconstitution (announced after close Dec 11); effective prior to market open Mon, Dec 21, 2026. Removed in the reconstitution: ALNY, CRWV, DXCM, MCHP, ODFL. Sector is provisional."
+    },
+    {
+      "ticker": "KMB",
+      "company": "Kimberly-Clark Corporation",
+      "index": "Nasdaq-100",
+      "sector": "Consumer Staples",
+      "status": "confirmed",
+      "market_cap_at_addition": null,
+      "announcement_date": "2026-12-11",
+      "effective_date": "2026-12-21",
+      "return_pct_announcement": null,
+      "price_last_updated": "2026-12-11",
+      "notes": "Dec 2026 annual Nasdaq-100 reconstitution (announced after close Dec 11); effective prior to market open Mon, Dec 21, 2026. Removed in the reconstitution: ALNY, CRWV, DXCM, MCHP, ODFL. Sector is provisional."
+    },
+    {
+      "ticker": "MDLN",
+      "company": "Medline Inc.",
+      "index": "Nasdaq-100",
+      "sector": "Health Care",
+      "status": "confirmed",
+      "market_cap_at_addition": null,
+      "announcement_date": "2026-12-11",
+      "effective_date": "2026-12-21",
+      "return_pct_announcement": null,
+      "price_last_updated": "2026-12-11",
+      "notes": "Dec 2026 annual Nasdaq-100 reconstitution (announced after close Dec 11); effective prior to market open Mon, Dec 21, 2026. Removed in the reconstitution: ALNY, CRWV, DXCM, MCHP, ODFL. Sector is provisional."
     },
     {
       "ticker": "LNG",
