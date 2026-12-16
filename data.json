@@ -1026,6 +1026,34 @@
       "marketCap": 29050107479
     },
     {
+      "ticker": "ADP",
+      "price": 308.4,
+      "ma50": 297.85,
+      "ma200": 248.75,
+      "above50": true,
+      "above200": true,
+      "return1d": -0.93,
+      "return1w": -3.56,
+      "return1m": 0.11,
+      "return3m": 13.57,
+      "returnYtd": 25.44,
+      "return12m": 19.21,
+      "returnFromLow": 2.83,
+      "vsSpx1d": 0.22,
+      "vsSpx1w": 0.2,
+      "vsSpx1m": 7.74,
+      "vsSpxYtd": 23.6,
+      "vsSpx12m": 17.19,
+      "high52": 319.96,
+      "low52": 185.06,
+      "newHigh": false,
+      "newLow": false,
+      "name": "Automatic Data Processing",
+      "sector": "Industrials",
+      "industry": "Human Resource & Employment Services",
+      "marketCap": 118708108796
+    },
+    {
       "ticker": "ADSK",
       "price": 225.81,
       "ma50": 246.14,
@@ -5030,34 +5058,6 @@
       "marketCap": 42504281557
     },
     {
-      "ticker": "EFX",
-      "price": 171.47,
-      "ma50": 174.66,
-      "ma200": 173.31,
-      "above50": false,
-      "above200": false,
-      "return1d": -2.48,
-      "return1w": -6.2,
-      "return1m": -8.57,
-      "return3m": 5.0,
-      "returnYtd": -18.91,
-      "return12m": -21.41,
-      "returnFromLow": -2.93,
-      "vsSpx1d": -1.33,
-      "vsSpx1w": -2.45,
-      "vsSpx1m": -0.94,
-      "vsSpxYtd": -20.75,
-      "vsSpx12m": -23.42,
-      "high52": 224.23,
-      "low52": 136.82,
-      "newHigh": false,
-      "newLow": false,
-      "name": "Equifax",
-      "sector": "Industrials",
-      "industry": "Research & Consulting Services",
-      "marketCap": 19478678784
-    },
-    {
       "ticker": "EG",
       "price": 388.36,
       "ma50": 403.71,
@@ -7159,23 +7159,23 @@
     },
     {
       "ticker": "HUBB",
-      "price": 423.76,
-      "ma50": 443.11,
-      "ma200": 474.7,
+      "price": 411.92,
+      "ma50": 441.77,
+      "ma200": 474.2,
       "above50": false,
       "above200": false,
-      "return1d": -1.32,
-      "return1w": -2.17,
-      "return1m": -2.68,
-      "return3m": -3.15,
-      "returnYtd": -7.35,
-      "return12m": -4.24,
-      "returnFromLow": 5.35,
-      "vsSpx1d": -0.17,
-      "vsSpx1w": 1.58,
-      "vsSpx1m": 4.95,
-      "vsSpxYtd": -9.19,
-      "vsSpx12m": -6.25,
+      "return1d": -2.79,
+      "return1w": -6.91,
+      "return1m": -2.61,
+      "return3m": -6.74,
+      "returnYtd": -9.94,
+      "return12m": -6.25,
+      "returnFromLow": 2.4,
+      "vsSpx1d": -1.64,
+      "vsSpx1w": -3.15,
+      "vsSpx1m": 5.03,
+      "vsSpxYtd": -11.77,
+      "vsSpx12m": -8.27,
       "high52": 552.52,
       "low52": 402.25,
       "newHigh": false,
@@ -8521,7 +8521,7 @@
       "vsSpxYtd": 23.91,
       "vsSpx12m": 28.14,
       "high52": 664.23,
-      "low52": 459.05,
+      "low52": 459.06,
       "newHigh": false,
       "newLow": false,
       "name": "Lockheed Martin",
@@ -9703,7 +9703,7 @@
       "name": "Nordson Corporation",
       "sector": "Industrials",
       "industry": "Industrial Machinery & Supplies & Components",
-      "marketCap": 17773110696
+      "marketCap": 17779040027
     },
     {
       "ticker": "NEE",
@@ -14015,7 +14015,7 @@
       "name": "Wells Fargo",
       "sector": "Financials",
       "industry": "Diversified Banks",
-      "marketCap": null
+      "marketCap": 219825498713
     },
     {
       "ticker": "WM",
@@ -14043,7 +14043,7 @@
       "name": "Waste Management",
       "sector": "Industrials",
       "industry": "Environmental & Facilities Services",
-      "marketCap": null
+      "marketCap": 93953177952
     },
     {
       "ticker": "WMB",
@@ -14071,7 +14071,7 @@
       "name": "Williams Companies",
       "sector": "Energy",
       "industry": "Oil & Gas Storage & Transportation",
-      "marketCap": null
+      "marketCap": 85201301465
     },
     {
       "ticker": "WMT",
@@ -14099,7 +14099,7 @@
       "name": "Walmart",
       "sector": "Consumer Staples",
       "industry": "Consumer Staples Merchandise Retail",
-      "marketCap": null
+      "marketCap": 953067036923
     },
     {
       "ticker": "WRB",
@@ -14127,7 +14127,7 @@
       "name": "W. R. Berkley Corporation",
       "sector": "Financials",
       "industry": "Property & Casualty Insurance",
-      "marketCap": null
+      "marketCap": 27035203019
     },
     {
       "ticker": "WSM",
@@ -14155,7 +14155,7 @@
       "name": "Williams-Sonoma, Inc.",
       "sector": "Consumer Discretionary",
       "industry": "Homefurnishing Retail",
-      "marketCap": null
+      "marketCap": 20645972273
     },
     {
       "ticker": "WST",
@@ -14183,7 +14183,7 @@
       "name": "West Pharmaceutical Services",
       "sector": "Health Care",
       "industry": "Health Care Supplies",
-      "marketCap": null
+      "marketCap": 25612969716
     },
     {
       "ticker": "WTW",
@@ -14211,7 +14211,7 @@
       "name": "Willis Towers Watson",
       "sector": "Financials",
       "industry": "Insurance Brokers",
-      "marketCap": null
+      "marketCap": 30968055030
     },
     {
       "ticker": "WY",
@@ -14239,7 +14239,7 @@
       "name": "Weyerhaeuser",
       "sector": "Real Estate",
       "industry": "Timber REITs",
-      "marketCap": null
+      "marketCap": 14183573360
     },
     {
       "ticker": "WYNN",
@@ -14267,7 +14267,7 @@
       "name": "Wynn Resorts",
       "sector": "Consumer Discretionary",
       "industry": "Casinos & Gaming",
-      "marketCap": null
+      "marketCap": 8386670747
     },
     {
       "ticker": "XEL",
@@ -14295,7 +14295,7 @@
       "name": "Xcel Energy",
       "sector": "Utilities",
       "industry": "Multi-Utilities",
-      "marketCap": null
+      "marketCap": 49504566802
     },
     {
       "ticker": "XOM",
@@ -14323,7 +14323,7 @@
       "name": "ExxonMobil",
       "sector": "Energy",
       "industry": "Integrated Oil & Gas",
-      "marketCap": null
+      "marketCap": 598136386963
     },
     {
       "ticker": "XYL",
