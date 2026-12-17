@@ -3100,5 +3100,42 @@
       "url": "https://pro.thestreet.com/market-commentary/no-fed-put-and-no-relief-from-cpi-sink-stocks-as-ai-worries-mount",
       "period": "PM"
     }
+  ],
+  "2026-12-16": [
+    {
+      "headline": "S&P 500 rallied 1.17% (+80.62) to 6,974.08 on Dec 16, led by chipmakers, and is up about 1.9% year to date.",
+      "summary": "A broad risk-on session pulled the benchmark back toward positive territory for the year after recent rate-hike jitters.",
+      "source": "AP / ceoeconomy",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16",
+      "period": "PM"
+    },
+    {
+      "headline": "Nasdaq Composite jumped about 1.5% (+342.07) to 23,448.50 while the Dow gained 0.4% to 47,916.42, snapping a five-day losing streak.",
+      "summary": "Tech leadership turned the Nasdaq positive for 2026 and ended the Dow's longest skid in weeks.",
+      "source": "AP / Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html",
+      "period": "PM"
+    },
+    {
+      "headline": "PHLX Semiconductor Index surged 5.99% as Nvidia, Intel, Broadcom and other AI chip names rallied after China signaled US chip-sector cooperation (unconfirmed by the White House).",
+      "summary": "The outsized chip move drove most of the index gains and signals traders positioning for easing export-control tensions.",
+      "source": "Yahoo Finance / Latin Times",
+      "url": null,
+      "period": "PM"
+    },
+    {
+      "headline": "Micron closed up nearly 8% at $801.79 on an expanded ~$8.5 billion Apple memory-chip commitment, one day before its fiscal Q1 report.",
+      "summary": "Micron's guidance of about $61.5B revenue and $38.15 adjusted EPS makes Thursday's print a key AI-memory demand test.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/video/micron-surges-8-8-5-212743719.html",
+      "period": "PM"
+    },
+    {
+      "headline": "Russell 2000 rose about 0.8% to 2,606.77 (up roughly 5% YTD), while airlines fell on higher oil prices and Treasury yields climbed.",
+      "summary": "Rising oil and yields remain headwinds for rate-sensitive and transport sectors after the Fed's Dec 9 hike to 4.00%-4.25%.",
+      "source": "AP / CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
+      "period": "PM"
+    }
   ]
 }
