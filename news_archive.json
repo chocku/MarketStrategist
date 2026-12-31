@@ -3137,5 +3137,42 @@
       "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
       "period": "PM"
     }
+  ],
+  "2026-12-30": [
+    {
+      "headline": "S&P 500 falls 0.8% to 7,331.44, Dow drops 493 points (1%) to 49,962.51 and Nasdaq slides 0.8% to 24,729.82 in a third straight losing session",
+      "summary": "Selling was broad, with all 11 S&P sectors lower, about 86% of S&P 500 stocks down and the Russell 2000 off 1.5%, leaving the Santa Claus rally absent so far.",
+      "source": "Eurasia Business News / AP",
+      "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/",
+      "period": "PM"
+    },
+    {
+      "headline": "Fed minutes show almost all officials see further rate hikes as likely after December's quarter-point increase to 4.00%-4.25%",
+      "summary": "Two participants had favored a half-point move, and the hawkish tone kept the 10-year Treasury yield above 5% while the dollar index touched a 22-month high.",
+      "source": "Kitco News / Eurasia Business News",
+      "url": "http://www.kitco.com/news/article/2026-12-30/gold-and-silver-extend-losses-hawkish-fed-minutes-sink-wall-street-crude",
+      "period": "PM"
+    },
+    {
+      "headline": "WTI crude sinks 3.3% to $76.36 and Brent falls 2.6% to $87.03 after US inventories rise 5 million barrels against an expected 2.1 million draw",
+      "summary": "The surprise stock build outweighed Houthi attacks on Saudi energy sites and offers some relief on the energy-driven inflation the Fed flagged.",
+      "source": "Kitco News / Eurasia Business News",
+      "url": "http://www.kitco.com/news/article/2026-12-30/gold-and-silver-extend-losses-hawkish-fed-minutes-sink-wall-street-crude",
+      "period": "PM"
+    },
+    {
+      "headline": "Chipmakers and megacap tech lead losses, with Nvidia down 2.5%, Meta 2.3% and Micron 2%, while Okta (+4.8%) and CrowdStrike (+3.4%) rally",
+      "summary": "Chip stocks weakened ahead of new US restrictions on China's access to advanced chips, while Google's disclosure of an AI code theft lifted cybersecurity names.",
+      "source": "Eurasia Business News",
+      "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/",
+      "period": "PM"
+    },
+    {
+      "headline": "Chicago Business Barometer drops to 53.9 in December from 57.4, missing expectations of about 56",
+      "summary": "Production slipped into contraction while order backlogs hit their highest since August 2021, pointing to cooling momentum as the Fed weighs more hikes.",
+      "source": "Kitco News / MNI",
+      "url": "http://www.kitco.com/news/article/2026-12-30/gold-and-silver-extend-losses-hawkish-fed-minutes-sink-wall-street-crude",
+      "period": "PM"
+    }
   ]
 }
